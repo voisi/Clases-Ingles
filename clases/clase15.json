@@ -1,0 +1,55 @@
+{
+  "id": "clase15",
+  "titulo": "Pidiendo una mesa",
+  "dialogo": [
+    { "ingles": "A: \"Hi! How are you guys doing today?\"", "espanol": "¡Hola! ¿Cómo están ustedes hoy?", "explicacion": "'How are you guys doing' es un saludo grupal muy común." },
+    { "ingles": "B: \"We're good, thanks. Can we get a table for two?\"", "espanol": "Estamos bien, gracias. ¿Podemos tener una mesa para dos?", "explicacion": "'Can we get' es la forma estándar de solicitar lugar o servicio." },
+    { "ingles": "A: \"Sure! Follow me, please.\"", "espanol": "¡Claro! Síganme, por favor.", "explicacion": "Instrucción del host para llevar a los clientes." },
+    { "ingles": "B: \"Thank you. Can we see the menu?\"", "espanol": "Gracias. ¿Podemos ver el menú?", "explicacion": "Solicitud para empezar a elegir." },
+    { "ingles": "A: \"Of course. Are you ready to order?\"", "espanol": "Por supuesto. ¿Están listos para pedir?", "explicacion": "Pregunta de transición al servicio." },
+    { "ingles": "B: \"Yes. I'll have the chicken and a Coke.\"", "espanol": "Sí. Tomaré el pollo y una Coca-Cola.", "explicacion": "Uso de 'I'll have' para ordenar." },
+    { "ingles": "A: \"Anything else for you?\"", "espanol": "¿Algo más para usted?", "explicacion": "Verificación de pedidos adicionales." },
+    { "ingles": "B: \"No, that's all for now.\"", "espanol": "No, eso es todo por ahora.", "explicacion": "'That's all' cierra el turno de pedido." },
+    { "ingles": "A: \"Great. I'll be right back with your drinks.\"", "espanol": "Genial. Ahora mismo vuelvo con sus bebidas.", "explicacion": "Compromiso de entrega inmediata." }
+  ],
+  "ejercicios": [
+    { "pregunta": "¿Cómo dirías \"mesa para dos\"?", "respuesta": "Table for two." },
+    { "pregunta": "Traduce: \"¿Están listos para pedir?\"", "respuesta": "Are you ready to order?" },
+    { "pregunta": "¿Cómo dices: \"Síganme, por favor\"?", "respuesta": "Follow me, please." },
+    { "pregunta": "Traduce: \"Tomaré el pollo\".", "respuesta": "I'll have the chicken." },
+    { "pregunta": "¿Cómo dirías: \"Eso es todo por ahora\"?", "respuesta": "That's all for now." },
+    { "pregunta": "Traduce: \"¿Podemos ver el menú?\"", "respuesta": "Can we see the menu?" },
+    { "pregunta": "¿Qué significa 'How are you guys doing'?", "respuesta": "¿Cómo están ustedes?" },
+    { "pregunta": "Traduce: \"Vuelvo enseguida\".", "respuesta": "I'll be right back." },
+    { "pregunta": "¿Cómo se dice \"bebidas\"?", "respuesta": "Drinks." },
+    { "pregunta": "Traduce: \"¿Algo más?\"", "respuesta": "Anything else?" }
+  ],
+  "repaso": {
+    "vocabularioAnki": [
+      { "palabra": "Table for two", "traduccion": "Mesa para dos" },
+      { "palabra": "Follow me", "traduccion": "Sígame / Síganme" },
+      { "palabra": "Ready to order", "traduccion": "Listos para pedir" },
+      { "palabra": "Chicken", "traduccion": "Pollo" },
+      { "palabra": "That's all", "traduccion": "Eso es todo" },
+      { "palabra": "Drinks", "traduccion": "Bebidas" },
+      { "palabra": "Right back", "traduccion": "De vuelta enseguida" },
+      { "palabra": "For now", "traduccion": "Por ahora" },
+      { "palabra": "Sure", "traduccion": "Claro / Seguro" },
+      { "palabra": "Menu", "traduccion": "Carta / Menú" }
+    ],
+    "nuevasConversaciones": [
+      {
+        "titulo": "Práctica: Almuerzo rápido",
+        "lineas": [
+          "A: \"Hi! ________________ (¿Podemos tener una mesa) for three?\"",
+          "B: \"Sure. ________________ (Síganme).\"",
+          "A: \"Thanks. ________________ (¿Podemos ver) the menu?\"",
+          "B: \"Yes. ________________ (¿Están listos) to order?\"",
+          "A: \"Yes. ________________ (Tomaré) a burger. ________________ (Eso es todo).\"",
+          "B: \"Great, ________________ (vuelvo enseguida) with your ________________ (bebidas).\""
+        ],
+        "respuestas": ["Can we get a table", "Follow me", "Can we see", "Are you ready", "I'll have", "That's all", "I'll be right back", "drinks"]
+      }
+    ]
+  }
+}

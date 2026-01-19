@@ -1,0 +1,219 @@
+/* ========================================
+  VARIABLES Y CONFIGURACIÓN GLOBAL
+  ========================================
+*/
+:root {
+  /* Paleta Naturaleza */
+  --naranja: #FF7A45;
+  --naranja-dark: #E66A39;
+  --naranja-soft: #FFF0EB;
+  
+  /* Nuevo Verde Naturaleza */
+  --verde: #2D914D;         /* Verde bosque vibrante */
+  --verde-dark: #236F3B;    /* Verde follaje profundo */
+  --verde-soft: #EAF7ED;    /* Menta muy suave para fondos */
+  
+  --fondo: #f8fafc;
+  --texto: #1e293b;
+  --texto-light: #64748b;
+  --blanco: #FFFFFF;
+  --borde-suave: #e2e8f0;
+  --radius: 1.25rem;
+}
+
+/* Reset y Base */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+  background-color: var(--fondo);
+  color: var(--texto);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 80px; /* Espacio para el logo superior */
+  
+  /* Fondo con gradientes naturales */
+  background-image: 
+    radial-gradient(at 0% 0%, hsla(142, 40%, 80%, 0.1) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, hsla(14, 100%, 77%, 0.05) 0px, transparent 50%);
+  background-attachment: fixed;
+}
+
+/* ========================================
+  LOGO CIRCULAR (ESQUINA SUPERIOR)
+  ========================================
+*/
+.logo-wrapper {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 100;
+}
+
+.logo-circle {
+  width: 55px;
+  height: 55px;
+  background: var(--blanco);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  border: 3px solid var(--blanco); /* Borde blanco para resaltar */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.logo-circle:hover {
+  transform: scale(1.1) rotate(5deg);
+  box-shadow: 0 6px 20px rgba(45, 145, 77, 0.2); /* Sombra color verde al pasar el mouse */
+}
+
+.logo-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ========================================
+  CONTENEDOR Y COMPONENTES
+  ========================================
+*/
+.container {
+  width: 100%;
+  max-width: 650px;
+  padding: 0 20px;
+  animation: slideUp 0.6s ease-out;
+}
+
+.card {
+  background: var(--blanco);
+  border-radius: var(--radius);
+  padding: clamp(1.5rem, 5vw, 2.5rem);
+  box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.04);
+  border: 1px solid var(--borde-suave);
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.lesson-item {
+  background: var(--blanco);
+  padding: 1.25rem;
+  border-radius: 1.25rem;
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  border: 2px solid var(--borde-suave);
+  transition: all 0.2s ease;
+}
+
+.lesson-item:hover {
+  border-color: var(--verde);
+  transform: translateX(4px);
+  background-color: var(--verde-soft);
+}
+
+/* ========================================
+  BOTONES (ESTILO TÁCTIL)
+  ========================================
+*/
+.btn {
+  min-height: 50px;
+  padding: 0.75rem 1.5rem;
+  border-radius: 1rem;
+  border: none;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  width: 100%;
+  transition: all 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Botón Naranja */
+.btn-primary {
+  background: var(--naranja);
+  color: white;
+  box-shadow: 0 4px 0 var(--naranja-dark);
+}
+
+.btn-primary:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--naranja-dark);
+}
+
+/* Botón Verde Naturaleza */
+.btn-repaso {
+  background: var(--verde);
+  color: white;
+  box-shadow: 0 4px 0 var(--verde-dark);
+}
+
+.btn-repaso:hover {
+  background: #34a858;
+}
+
+.btn-repaso:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--verde-dark);
+}
+
+/* ========================================
+  INPUTS Y OTROS
+  ========================================
+*/
+input[type="text"] {
+  width: 100%;
+  padding: 1rem;
+  border: 2px solid var(--borde-suave);
+  border-radius: 1rem;
+  font-family: inherit;
+  text-align: center;
+  font-size: 1.1rem;
+  margin: 1rem 0;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--verde);
+  box-shadow: 0 0 0 4px var(--verde-soft);
+}
+
+/* Media Query para Desktop */
+@media (min-width: 640px) {
+  .logo-circle {
+    width: 70px;
+    height: 70px;
+  }
+
+  .lesson-item {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .btn {
+    width: auto;
+    min-width: 160px;
+  }
+}
+
+/* Animaciones */
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hidden { display: none !important; }

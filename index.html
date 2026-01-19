@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Voisi English Academy | Offline</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  
+</head>
+<body>
+
+    <div class="logo-wrapper">
+    <div class="logo-circle">
+      <img src="imag/voisilogo.webp" alt="Logo">
+    </div>
+  </div>
+
+  <!-- Vista principal: lista de clases -->
+  <div id="view-home" class="container">
+    <div class="card">
+      <h2>Voisi English Academy</h2>
+      <p>Selecciona una lección para comenzar:</p>
+      <div id="lesson-list"></div>
+    </div>
+  </div>
+
+  <!-- Vista de lección -->
+  <div id="view-lesson" class="hidden container">
+    <button onclick="volverAlInicio()" class="back-btn">← Volver</button>
+    <div id="lesson-content"></div>
+  </div>
+
+  <!-- Vista de repaso -->
+  <div id="view-repaso" class="hidden container">
+    <button onclick="volverAlInicio()" class="back-btn">← Volver</button>
+    <div id="repaso-content"></div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

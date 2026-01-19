@@ -1,0 +1,54 @@
+{
+  "id": "clase8",
+  "titulo": "Pidiendo el plato fuerte",
+  "dialogo": [
+    { "ingles": "A: \"Are you ready to order?\"", "espanol": "¿Están listos para pedir?", "explicacion": "Pregunta estándar del mesero para tomar la orden." },
+    { "ingles": "B: \"I think so. I'll have the grilled salmon, please.\"", "espanol": "Creo que sí. Tomaré el salmón a la parrilla, por favor.", "explicacion": "'I'll have' es la forma más común de pedir comida." },
+    { "ingles": "A: \"Would you like any sides with that?\"", "espanol": "¿Le gustaría algún acompañamiento con eso?", "explicacion": "'Sides' se refiere a guarniciones como papas o ensalada." },
+    { "ingles": "B: \"Yes, can I have the roasted vegetables?\"", "espanol": "Sí, ¿me da los vegetales asados?", "explicacion": "'Roasted' indica que están cocinados al horno o asados." },
+    { "ingles": "A: \"Certainly. And for you, sir?\"", "espanol": "Ciertamente. ¿Y para usted, señor?", "explicacion": "Una forma educada de pasar al siguiente comensal." },
+    { "ingles": "I'll have the steak, medium-rare.", "espanol": "Tomaré el filete, término medio.", "explicacion": "'Medium-rare' es el término de cocción (sellado por fuera, rojo por dentro)." },
+    { "ingles": "A: \"Perfect. I'll get that started for you.\"", "espanol": "Perfecto. Empezaré con su pedido.", "explicacion": "Indica que la orden será enviada a la cocina de inmediato." }
+  ],
+  "ejercicios": [
+    { "pregunta": "Traduce: \"¿Están listos para pedir?\"", "respuesta": "Are you ready to order?" },
+    { "pregunta": "¿Cómo dices: \"Tomaré el salmón\"?", "respuesta": "I'll have the salmon." },
+    { "pregunta": "¿Qué significa 'sides' en un restaurante?", "respuesta": "Acompañamientos / Guarniciones." },
+    { "pregunta": "Traduce: \"Vegetales asados\".", "respuesta": "Roasted vegetables." },
+    { "pregunta": "¿Cómo pides la carne en 'término medio'?", "respuesta": "Medium-rare." },
+    { "pregunta": "Traduce: \"Creo que sí\".", "respuesta": "I think so." },
+    { "pregunta": "¿Qué significa 'grilled'?", "respuesta": "A la parrilla." },
+    { "pregunta": "Traduce: \"¿Le gustaría algo más con eso?\"", "respuesta": "Would you like anything else with that?" },
+    { "pregunta": "¿Cómo dirías \"Ciertamente\" de forma profesional?", "respuesta": "Certainly." },
+    { "pregunta": "Traduce: \"Empezaré con su pedido\".", "respuesta": "I'll get that started for you." }
+  ],
+  "repaso": {
+    "vocabularioAnki": [
+      { "palabra": "Ready to order", "traduccion": "Listo para pedir" },
+      { "palabra": "I'll have", "traduccion": "Tomaré / Pediré" },
+      { "palabra": "Grilled", "traduccion": "A la parrilla" },
+      { "palabra": "Sides", "traduccion": "Acompañamientos" },
+      { "palabra": "Roasted", "traduccion": "Asado" },
+      { "palabra": "Steak", "traduccion": "Filete / Bistec" },
+      { "palabra": "Medium-rare", "traduccion": "Término medio" },
+      { "palabra": "Certainly", "traduccion": "Ciertamente / Por supuesto" },
+      { "palabra": "Get that started", "traduccion": "Empezar el proceso/pedido" },
+      { "palabra": "Sir", "traduccion": "Señor (formal)" }
+    ],
+    "nuevasConversaciones": [
+      {
+        "titulo": "Práctica: Pidiendo la cena",
+        "lineas": [
+          "A: \"Good evening. ________________ (¿Están listos para pedir?)?\"",
+          "B: \"Yes, ________________ (tomaré) the chicken.\"",
+          "A: \"Great. ________________ (¿Alguna guarnición) with that?\"",
+          "B: \"Can I have ________________ (vegetales asados)?\"",
+          "A: \"________________ (Ciertamente). And ________________ (para usted)?\"",
+          "C: \"The ________________ (filete), please. ________________ (Término medio).\"",
+          "A: \"________________ (Perfecto). I'll ________________ (empezaré con eso) now.\""
+        ],
+        "respuestas": ["Are you ready to order", "I'll have", "Any sides", "roasted vegetables", "Certainly", "for you", "steak", "Medium-rare", "Perfect", "get that started"]
+      }
+    ]
+  }
+}

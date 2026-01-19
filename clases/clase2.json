@@ -1,0 +1,56 @@
+{
+  "id": "clase2",
+  "titulo": "Hacer planes para cenar",
+  "dialogo": [
+    { "ingles": "A: \"What are you up to tonight?\"", "espanol": "¿Qué vas a hacer esta noche?", "explicacion": "'What are you up to' es una alternativa común a 'What are you doing'." },
+    { "ingles": "B: \"Not much. Just chilling at home. Why?\"", "espanol": "No mucho. Solo relajado en casa. ¿Por?", "explicacion": "'Chilling' es relajarse de forma muy informal." },
+    { "ingles": "A: \"Wanna grab dinner or something?\"", "espanol": "¿Quieres ir a cenar o algo?", "explicacion": "'Grab dinner' implica una comida rápida o informal." },
+    { "ingles": "B: \"Yeah, I'm down. What time?\"", "espanol": "Sí, me apunto. ¿A qué hora?", "explicacion": "'I'm down' significa estar de acuerdo con un plan." },
+    { "ingles": "A: \"I dunno, like around 7?\"", "espanol": "No sé, ¿como a las 7?", "explicacion": "'I dunno' es la pronunciación relajada de 'I don't know'." },
+    { "ingles": "B: \"Sounds good. Pick me up?\"", "espanol": "Me parece bien. ¿Pasas por mí?", "explicacion": "'Pick someone up' es recoger a alguien en coche." },
+    { "ingles": "A: \"Yeah, I'll swing by around 6:45.\"", "espanol": "Sí, pasaré como a las 6:45.", "explicacion": "'Swing by' significa hacer una parada rápida en un lugar." },
+    { "ingles": "B: \"Cool. See you then.\"", "espanol": "Genial. Nos vemos entonces.", "explicacion": "Cierre estándar para un encuentro planeado." }
+  ],
+  "ejercicios": [
+    { "pregunta": "¿Cómo preguntarías informalmente: \"¿Qué haces esta noche?\"?", "respuesta": "What are you up to tonight?" },
+    { "pregunta": "¿Qué significa la expresión \"I'm down\"?", "respuesta": "Me apunto / De acuerdo." },
+    { "pregunta": "¿Cómo dirías \"pasaré por ahí\" (brevemente) en inglés?", "respuesta": "I'll swing by." },
+    { "pregunta": "Traduce: \"¿Quieres ir a cenar o algo?\"", "respuesta": "Wanna grab dinner or something?" },
+    { "pregunta": "¿Cómo se dice \"recógeme\" o \"pasa por mí\"?", "respuesta": "Pick me up?" },
+    { "pregunta": "¿Qué significa 'chilling'?", "respuesta": "Relajándose / descansando." },
+    { "pregunta": "Traduce: \"No mucho\" (como respuesta a planes).", "respuesta": "Not much." },
+    { "pregunta": "¿Cómo dirías \"como a las 7\" de forma imprecisa?", "respuesta": "Like around 7?" },
+    { "pregunta": "Traduce: \"Nos vemos entonces\".", "respuesta": "See you then." },
+    { "pregunta": "¿Cómo se escribe 'I don't know' de forma muy informal?", "respuesta": "I dunno." }
+  ],
+  "repaso": {
+    "vocabularioAnki": [
+      { "palabra": "What are you up to?", "traduccion": "¿Qué estás haciendo?" },
+      { "palabra": "Chilling", "traduccion": "Relajándose" },
+      { "palabra": "Grab dinner", "traduccion": "Ir a cenar algo" },
+      { "palabra": "I'm down", "traduccion": "Me apunto" },
+      { "palabra": "I dunno", "traduccion": "No lo sé (informal)" },
+      { "palabra": "Pick me up", "traduccion": "Recógeme / Pasa por mí" },
+      { "palabra": "Swing by", "traduccion": "Pasar por un lugar" },
+      { "palabra": "Around 7", "traduccion": "Cerca de las 7" },
+      { "palabra": "Sounds good", "traduccion": "Me parece bien" },
+      { "palabra": "See you then", "traduccion": "Nos vemos entonces" }
+    ],
+    "nuevasConversaciones": [
+      {
+        "titulo": "Práctica: La Cafetería",
+        "lineas": [
+          "A: \"Hey! ________________ (¿Qué vas a hacer esta noche?)?\"",
+          "B: \"________________ (No mucho). Just ________________ (relajado) at home.\"",
+          "A: \"Wanna ________________ (ir por un café o algo)?\"",
+          "B: \"Yeah, ________________ (me apunto). What time?\"",
+          "A: \"________________ (No sé), ________________ (como a las 4)?\"",
+          "B: \"________________ (Me parece bien). ________________ (¿Pasas por mí?)?\"",
+          "A: \"Yeah, ________________ (pasaré) around 3:45.\"",
+          "B: \"Cool. ________________ (Nos vemos entonces).\""
+        ],
+        "respuestas": ["What are you up to tonight", "Not much", "chilling", "grab coffee or something", "I'm down", "I dunno", "around 4", "Sounds good", "Pick me up", "I'll swing by", "See you then"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "clase3",
+  "titulo": "Llegar tarde por el tráfico",
+  "dialogo": [
+    { "ingles": "A: \"Hey, where are you? I'm already here.\"", "espanol": "Oye, ¿dónde estás? Ya estoy aquí.", "explicacion": "'Already' indica que la persona ya llegó." },
+    { "ingles": "B: \"Sorry, I'm running late. Traffic is crazy.\"", "espanol": "Perdón, voy tarde. El tráfico está loco.", "explicacion": "'Running late' es la frase clave para avisar de un retraso." },
+    { "ingles": "A: \"No worries. How long?\"", "espanol": "No te preocupes. ¿Cuánto falta?", "explicacion": "'How long' pregunta por el tiempo de espera restante." },
+    { "ingles": "B: \"I'm like 10 minutes away.\"", "espanol": "Estoy como a 10 minutos.", "explicacion": "'Away' indica distancia temporal del punto de encuentro." },
+    { "ingles": "A: \"Okay, I'll just hang out here.\"", "espanol": "Vale, me quedaré por aquí.", "explicacion": "'Hang out' significa pasar el rato esperando." },
+    { "ingles": "B: \"Thanks for waiting. I'm on my way.\"", "espanol": "Gracias por esperar. Voy en camino.", "explicacion": "'On my way' significa que ya estás en movimiento." },
+    { "ingles": "A: \"All good. No rush.\"", "espanol": "Todo bien. Sin prisa.", "explicacion": "'No rush' quita presión al que llega tarde." },
+    { "ingles": "B: \"I'm pulling up now.\"", "espanol": "Estoy llegando/estacionando ahora.", "explicacion": "'Pulling up' se usa cuando el coche llega al destino." }
+  ],
+  "ejercicios": [
+    { "pregunta": "¿Cómo dirías \"voy con retraso\" o \"se me hizo tarde\"?", "respuesta": "I'm running late." },
+    { "pregunta": "Traduce: \"Sin prisa\".", "respuesta": "No rush." },
+    { "pregunta": "¿Cómo se dice \"voy en camino\"?", "respuesta": "I'm on my way." },
+    { "pregunta": "Traduce: \"Ya estoy aquí\".", "respuesta": "I'm already here." },
+    { "pregunta": "¿Qué significa 'pulling up'?", "respuesta": "Llegar con el coche / detenerse." },
+    { "pregunta": "Traduce: \"No te preocupes\".", "respuesta": "No worries." },
+    { "pregunta": "¿Cómo preguntarías cuánto tiempo falta?", "respuesta": "How long?" },
+    { "pregunta": "Traduce: \"Estoy a 10 minutos de distancia\".", "respuesta": "I'm 10 minutes away." },
+    { "pregunta": "¿Qué significa 'hang out' en este contexto?", "respuesta": "Pasar el rato / quedarse ahí." },
+    { "pregunta": "Traduce: \"Gracias por esperar\".", "respuesta": "Thanks for waiting." }
+  ],
+  "repaso": {
+    "vocabularioAnki": [
+      { "palabra": "Already here", "traduccion": "Ya estoy aquí" },
+      { "palabra": "Running late", "traduccion": "Ir con retraso" },
+      { "palabra": "Traffic is crazy", "traduccion": "El tráfico está loco" },
+      { "palabra": "No worries", "traduccion": "No te preocupes" },
+      { "palabra": "How long?", "traduccion": "¿Cuánto falta?" },
+      { "palabra": "10 minutes away", "traduccion": "A 10 minutos" },
+      { "palabra": "Hang out", "traduccion": "Pasar el rato / esperar" },
+      { "palabra": "On my way", "traduccion": "En camino" },
+      { "palabra": "No rush", "traduccion": "Sin prisa" },
+      { "palabra": "Pulling up", "traduccion": "Llegando (en coche)" }
+    ],
+    "nuevasConversaciones": [
+      {
+        "titulo": "Práctica: La Cita",
+        "lineas": [
+          "A: \"Where are you? I'm ________________ (ya aquí).\"",
+          "B: \"Sorry, I'm ________________ (yendo tarde). ________________ (El tráfico está loco).\"",
+          "A: \"________________ (No te preocupes). ________________ (¿Cuánto falta?)?\"",
+          "B: \"I'm ________________ (a 5 minutos).\"",
+          "A: \"Okay, I'll ________________ (esperaré/pasaré el rato) in the cafe.\"",
+          "B: \"________________ (Gracias por esperar). I'm ________________ (en camino).\"",
+          "A: \"All good. ________________ (Sin prisa).\"",
+          "B: \"I'm ________________ (llegando/parando) now!\""
+        ],
+        "respuestas": ["already here", "running late", "Traffic is crazy", "No worries", "How long", "5 minutes away", "hang out", "Thanks for waiting", "on my way", "No rush", "pulling up"]
+      }
+    ]
+  }
+}

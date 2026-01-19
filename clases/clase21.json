@@ -1,0 +1,54 @@
+{
+  "id": "clase21",
+  "titulo": "Preguntando por una dirección",
+  "dialogo": [
+    { "ingles": "A: \"Excuse me, can you help me?\"", "espanol": "Disculpe, ¿me puede ayudar?", "explicacion": "Forma educada de abordar a un desconocido." },
+    { "ingles": "B: \"Sure! What do you need?\"", "espanol": "¡Claro! ¿Qué necesita?", "explicacion": "Disposición para ayudar." },
+    { "ingles": "A: \"I’m trying to find the downtown library.\"", "espanol": "Estoy tratando de encontrar la biblioteca del centro.", "explicacion": "'Trying to find' indica una búsqueda activa." },
+    { "ingles": "B: \"Oh, it’s not far. Go straight for two blocks, then turn left on Maple Street.\"", "espanol": "Oh, no está lejos. Ve derecho por dos cuadras, luego gira a la izquierda en la calle Maple.", "explicacion": "'Go straight' es seguir derecho; 'blocks' son cuadras." },
+    { "ingles": "A: \"Left on Maple Street, got it. Is it on the corner?\"", "espanol": "Izquierda en la calle Maple, entendido. ¿Está en la esquina?", "explicacion": "'Corner' es la esquina de una calle." },
+    { "ingles": "B: \"Yeah, it’s right across from the post office.\"", "espanol": "Sí, está justo frente a la oficina de correos.", "explicacion": "'Across from' significa enfrente de (al otro lado de la calle)." },
+    { "ingles": "A: \"Perfect! Thanks so much.\"", "espanol": "¡Perfecto! Muchas gracias.", "explicacion": "Agradecimiento enfático." },
+    { "ingles": "B: \"No problem! You can’t miss it.\"", "espanol": "¡No hay problema! No tiene pérdida (no te puedes perder).", "explicacion": "'You can't miss it' se dice cuando un lugar es fácil de ver." }
+  ],
+  "ejercicios": [
+    { "pregunta": "¿Cómo dirías \"Sigue derecho\"?", "respuesta": "Go straight." },
+    { "pregunta": "Traduce: \"Gira a la izquierda\".", "respuesta": "Turn left." },
+    { "pregunta": "¿Cómo se dice \"cuadras\"?", "respuesta": "Blocks." },
+    { "pregunta": "Traduce: \"En la esquina\".", "respuesta": "On the corner." },
+    { "pregunta": "¿Qué significa 'Across from'?", "respuesta": "Frente a / Al otro lado de." },
+    { "pregunta": "Traduce: \"Biblioteca\".", "respuesta": "Library." },
+    { "pregunta": "¿Cómo dirías \"No está lejos\"?", "respuesta": "It's not far." },
+    { "pregunta": "Traduce: \"Oficina de correos\".", "respuesta": "Post office." },
+    { "pregunta": "¿Qué significa 'You can't miss it'?", "respuesta": "No tiene pérdida / Es fácil de encontrar." },
+    { "pregunta": "Traduce: \"Estoy tratando de encontrar...\".", "respuesta": "I'm trying to find..." }
+  ],
+  "repaso": {
+    "vocabularioAnki": [
+      { "palabra": "Library", "traduccion": "Biblioteca" },
+      { "palabra": "Go straight", "traduccion": "Seguir derecho" },
+      { "palabra": "Turn left", "traduccion": "Girar a la izquierda" },
+      { "palabra": "Blocks", "traduccion": "Cuadras" },
+      { "palabra": "Corner", "traduccion": "Esquina" },
+      { "palabra": "Across from", "traduccion": "Frente a" },
+      { "palabra": "Post office", "traduccion": "Oficina de correos" },
+      { "palabra": "Not far", "traduccion": "No lejos" },
+      { "palabra": "Downtown", "traduccion": "Centro de la ciudad" },
+      { "palabra": "Can't miss it", "traduccion": "No te puedes perder" }
+    ],
+    "nuevasConversaciones": [
+      {
+        "titulo": "Práctica: Buscando el banco",
+        "lineas": [
+          "A: \"________________ (Disculpe), ________________ (estoy tratando de encontrar) the bank.\"",
+          "B: \"It's ________________ (no lejos). ________________ (Sigue derecho) one ________________ (cuadra).\"",
+          "A: \"One block, and then?\"",
+          "B: \"________________ (Gira a la derecha). It's ________________ (en la esquina), ________________ (frente a) the park.\"",
+          "A: \"Thanks!\"",
+          "B: \"________________ (No te puedes perder).\""
+        ],
+        "respuestas": ["Excuse me", "I'm trying to find", "not far", "Go straight", "block", "Turn right", "on the corner", "across from", "You can't miss it"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "clase16",
+  "titulo": "Pagando y dejando propina",
+  "dialogo": [
+    { "ingles": "A: \"How was everything? Did you enjoy your meal?\"", "espanol": "¿Cómo estuvo todo? ¿Disfrutaron su comida?", "explicacion": "Pregunta final de servicio." },
+    { "ingles": "B: \"It was delicious, thank you! Can we get the bill?\"", "espanol": "¡Estuvo delicioso, gracias! ¿Nos traes la cuenta?", "explicacion": "'Bill' es la cuenta (común en UK y también aceptado en USA)." },
+    { "ingles": "A: \"Sure thing. Would you like to pay together or separately?\"", "espanol": "Claro que sí. ¿Les gustaría pagar juntos o por separado?", "explicacion": "'Sure thing' es un 'claro' muy amable." },
+    { "ingles": "B: \"Separately, please. We're splitting it.\"", "espanol": "Por separado, por favor. Vamos a dividirla.", "explicacion": "'Splitting it' significa que cada uno paga su parte." },
+    { "ingles": "A: \"No problem. I'll bring the card machine right away.\"", "espanol": "Sin problema. Traeré la terminal de tarjetas enseguida.", "explicacion": "'Card machine' es la terminal para cobrar." },
+    { "ingles": "B: \"Do you take cash too?\"", "espanol": "¿Aceptan efectivo también?", "explicacion": "'Cash' se refiere al dinero físico." },
+    { "ingles": "A: \"Yes, cash is fine. Here is your change.\"", "espanol": "Sí, el efectivo está bien. Aquí tiene su cambio.", "explicacion": "'Change' significa cambio o vuelta del dinero." },
+    { "ingles": "B: \"Thank you. You were very kind.\"", "espanol": "Gracias. Fue usted muy amable.", "explicacion": "Cumplido hacia el servicio." },
+    { "ingles": "A: \"Thank you! Have a great rest of your day.\"", "espanol": "¡Gracias! Tengan un excelente resto del día.", "explicacion": "Despedida profesional." }
+  ],
+  "ejercicios": [
+    { "pregunta": "¿Cómo pides la cuenta?", "respuesta": "Can we get the bill?" },
+    { "pregunta": "Traduce: \"Dividir la cuenta\".", "respuesta": "Splitting the bill." },
+    { "pregunta": "¿Cómo se dice \"efectivo\"?", "respuesta": "Cash." },
+    { "pregunta": "Traduce: \"Aquí tiene su cambio\".", "respuesta": "Here is your change." },
+    { "pregunta": "¿Cómo dirías \"Por separado, por favor\"?", "respuesta": "Separately, please." },
+    { "pregunta": "Traduce: \"Fue muy amable\".", "respuesta": "You were very kind." },
+    { "pregunta": "¿Qué significa 'Sure thing'?", "respuesta": "Claro / Por supuesto." },
+    { "pregunta": "Traduce: \"¿Aceptan efectivo?\"", "respuesta": "Do you take cash?" },
+    { "pregunta": "¿Cómo dirías \"Enseguida\"?", "respuesta": "Right away." },
+    { "pregunta": "Traduce: \"Tenga un excelente día\".", "respuesta": "Have a great day." }
+  ],
+  "repaso": {
+    "vocabularioAnki": [
+      { "palabra": "Bill", "traduccion": "Cuenta" },
+      { "palabra": "Together", "traduccion": "Juntos" },
+      { "palabra": "Separately", "traduccion": "Por separado" },
+      { "palabra": "Splitting", "traduccion": "Dividiendo" },
+      { "palabra": "Card machine", "traduccion": "Terminal de tarjetas" },
+      { "palabra": "Cash", "traduccion": "Efectivo" },
+      { "palabra": "Change", "traduccion": "Cambio / Vuelta" },
+      { "palabra": "Kind", "traduccion": "Amable" },
+      { "palabra": "Rest of your day", "traduccion": "Resto de tu día" },
+      { "palabra": "Delicious", "traduccion": "Delicioso" }
+    ],
+    "nuevasConversaciones": [
+      {
+        "titulo": "Práctica: Pago rápido",
+        "lineas": [
+          "A: \"Was ________________ (todo delicioso)?\"",
+          "B: \"Yes! ________________ (¿Nos traes la cuenta?)?\"",
+          "A: \"Together or ________________ (por separado)?\"",
+          "B: \"________________ (Separado), please. ________________ (Aceptan efectivo)?\"",
+          "A: \"Yes. Here is ________________ (tu cambio). ________________ (Fue muy amable).\"",
+          "B: \"Thanks! ________________ (Tenga un buen resto del día).\""
+        ],
+        "respuestas": ["everything delicious", "Can we get the bill", "separately", "Separately", "Do you take cash", "your change", "You were very kind", "Have a great rest of your day"]
+      }
+    ]
+  }
+}

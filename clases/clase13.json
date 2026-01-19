@@ -1,0 +1,52 @@
+{
+  "id": "clase13",
+  "titulo": "A qué te dedicas",
+  "dialogo": [
+    { "ingles": "A: \"What do you do for a living?\"", "espanol": "¿A qué te dedicas?", "explicacion": "Frase idiomática para preguntar por el trabajo de alguien." },
+    { "ingles": "B: \"I'm a graphic designer. I work for a small agency.\"", "espanol": "Soy diseñador gráfico. Trabajo para una agencia pequeña.", "explicacion": "Uso de 'a/an' antes de las profesiones." },
+    { "ingles": "A: \"Oh, that sounds interesting. Do you like it?\"", "espanol": "Oh, eso suena interesante. ¿Te gusta?", "explicacion": "Muestra curiosidad por la carrera del otro." },
+    { "ingles": "B: \"Yeah, I love being creative every day.\"", "espanol": "Sí, me encanta ser creativo todos los días.", "explicacion": "'Being' se usa aquí como el acto de ser." },
+    { "ingles": "A: \"How long have you been doing that?\"", "espanol": "¿Cuánto tiempo llevas haciendo eso?", "explicacion": "Pregunta sobre la experiencia o duración." },
+    { "ingles": "B: \"For about five years now.\"", "espanol": "Desde hace unos cinco años.", "explicacion": "'For' indica duración de tiempo." }
+  ],
+  "ejercicios": [
+    { "pregunta": "¿Cómo preguntas \"¿A qué te dedicas?\"?", "respuesta": "What do you do for a living?" },
+    { "pregunta": "Traduce: \"Diseñador gráfico\".", "respuesta": "Graphic designer." },
+    { "pregunta": "¿Cómo dirías \"Trabajo para una agencia\"?", "respuesta": "I work for an agency." },
+    { "pregunta": "Traduce: \"Eso suena interesante\".", "respuesta": "That sounds interesting." },
+    { "pregunta": "¿Cómo preguntas cuánto tiempo lleva alguien en su trabajo?", "respuesta": "How long have you been doing that?" },
+    { "pregunta": "Traduce: \"Me encanta ser creativo\".", "respuesta": "I love being creative." },
+    { "pregunta": "¿Qué significa 'for a living'?", "respuesta": "Como medio de vida / profesión." },
+    { "pregunta": "Traduce: \"Todos los días\".", "respuesta": "Every day." },
+    { "pregunta": "¿Cómo dirías \"Desde hace unos cinco años\"?", "respuesta": "For about five years now." },
+    { "pregunta": "Traduce: \"¿Te gusta?\"", "respuesta": "Do you like it?" }
+  ],
+  "repaso": {
+    "vocabularioAnki": [
+      { "palabra": "Do for a living", "traduccion": "Dedicarse a / Ganarse la vida" },
+      { "palabra": "Graphic designer", "traduccion": "Diseñador gráfico" },
+      { "palabra": "Agency", "traduccion": "Agencia" },
+      { "palabra": "Interesting", "traduccion": "Interesante" },
+      { "palabra": "Creative", "traduccion": "Creativo" },
+      { "palabra": "How long", "traduccion": "Cuánto tiempo" },
+      { "palabra": "Every day", "traduccion": "Cada día" },
+      { "palabra": "About", "traduccion": "Aproximadamente / Sobre" },
+      { "palabra": "Small", "traduccion": "Pequeño" },
+      { "palabra": "Work for", "traduccion": "Trabajar para" }
+    ],
+    "nuevasConversaciones": [
+      {
+        "titulo": "Práctica: Hablando de trabajo",
+        "lineas": [
+          "A: \"So, ________________ (¿a qué te dedicas?)?\"",
+          "B: \"I'm ________________ (un diseñador). I ________________ (trabajo para) a ________________ (agencia).\"",
+          "A: \"That ________________ (suena interesante). ________________ (¿Te gusta?)?\"",
+          "B: \"Yes, I like ________________ (ser creativo).\"",
+          "A: \"________________ (¿Cuánto tiempo llevas) doing that?\"",
+          "B: \"________________ (Desde hace unos) three years.\""
+        ],
+        "respuestas": ["what do you do for a living", "a designer", "work for", "small agency", "sounds interesting", "Do you like it", "being creative", "How long have you been", "For about"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "clase14",
+  "titulo": "Planes para el concierto",
+  "dialogo": [
+    { "ingles": "A: \"I'm so excited about the concert tomorrow!\"", "espanol": "¡Estoy tan emocionado por el concierto de mañana!", "explicacion": "'Excited' se usa para emoción positiva; no confundir con excitación física." },
+    { "ingles": "B: \"Me too! I've been waiting for months.\"", "espanol": "¡Yo también! He estado esperando por meses.", "explicacion": "Uso del presente perfecto continuo para una acción que sigue vigente." },
+    { "ingles": "A: \"What time should we meet?\"", "espanol": "¿A qué hora deberíamos encontrarnos?", "explicacion": "'Meet' es encontrarse o reunirse con alguien." },
+    { "ingles": "B: \"Let's meet at the entrance at 6:30.\"", "espanol": "Encontrémonos en la entrada a las 6:30.", "explicacion": "'Let's' es la invitación a realizar una acción conjunta." },
+    { "ingles": "A: \"Sounds good. Don't forget the tickets!\"", "espanol": "Me parece bien. ¡No olvides las entradas!", "explicacion": "'Tickets' aplica para conciertos, cine o transporte." },
+    { "ingles": "B: \"Don't worry, I have them right here.\"", "espanol": "No te preocupes, las tengo justo aquí.", "explicacion": "'Right here' enfatiza la inmediatez de la ubicación." }
+  ],
+  "ejercicios": [
+    { "pregunta": "¿Cómo dirías: \"Estoy muy emocionado\"?", "respuesta": "I'm so excited." },
+    { "pregunta": "Traduce: \"He estado esperando por meses\".", "respuesta": "I've been waiting for months." },
+    { "pregunta": "¿Cómo preguntarías a qué hora verse?", "respuesta": "What time should we meet?" },
+    { "pregunta": "Traduce: \"En la entrada\".", "respuesta": "At the entrance." },
+    { "pregunta": "¿Cómo dices: \"No olvides los boletos\"?", "respuesta": "Don't forget the tickets." },
+    { "pregunta": "Traduce: \"No te preocupes\".", "respuesta": "Don't worry." },
+    { "pregunta": "¿Qué significa 'Me too'?", "respuesta": "Yo también." },
+    { "pregunta": "Traduce: \"Mañana\".", "respuesta": "Tomorrow." },
+    { "pregunta": "¿Cómo dirías \"Justo aquí\"?", "respuesta": "Right here." },
+    { "pregunta": "Traduce: \"A las seis y media\".", "respuesta": "At six thirty." }
+  ],
+  "repaso": {
+    "vocabularioAnki": [
+      { "palabra": "Excited", "traduccion": "Emocionado" },
+      { "palabra": "Waiting", "traduccion": "Esperando" },
+      { "palabra": "Meet", "traduccion": "Encontrarse / Reunirse" },
+      { "palabra": "Entrance", "traduccion": "Entrada" },
+      { "palabra": "Tickets", "traduccion": "Entradas / Boletos" },
+      { "palabra": "Don't worry", "traduccion": "No te preocupes" },
+      { "palabra": "Months", "traduccion": "Meses" },
+      { "palabra": "Should we", "traduccion": "¿Deberíamos?" },
+      { "palabra": "Forget", "traduccion": "Olvidar" },
+      { "palabra": "Right here", "traduccion": "Justo aquí" }
+    ],
+    "nuevasConversaciones": [
+      {
+        "titulo": "Práctica: La Película",
+        "lineas": [
+          "A: \"I am ________________ (emocionado) about the movie!\"",
+          "B: \"________________ (Yo también)! I ________________ (he estado esperando) a long time.\"",
+          "A: \"________________ (¿A qué hora deberíamos) meet?\"",
+          "B: \"________________ (Encontrémonos) at 7ish. ________________ (No olvides) the money!\"",
+          "A: \"________________ (No te preocupes), I have it ________________ (justo aquí).\""
+        ],
+        "respuestas": ["excited", "Me too", "I've been waiting", "What time should we", "Let's meet", "Don't forget", "Don't worry", "right here"]
+      }
+    ]
+  }
+}

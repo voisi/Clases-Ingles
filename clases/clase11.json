@@ -1,0 +1,52 @@
+{
+  "id": "clase11",
+  "titulo": "Pidiendo la cuenta",
+  "dialogo": [
+    { "ingles": "A: \"Could we have the check, please?\"", "espanol": "¿Podría traernos la cuenta, por favor?", "explicacion": "'Check' es la palabra americana para la cuenta; en UK se usa 'bill'." },
+    { "ingles": "B: \"Sure, I'll be right back with that.\"", "espanol": "Claro, ahora mismo vuelvo con eso.", "explicacion": "Confirmación de que el mesero va por la cuenta." },
+    { "ingles": "A: \"Do you take credit cards?\"", "espanol": "¿Aceptan tarjetas de crédito?", "explicacion": "Pregunta sobre el método de pago." },
+    { "ingles": "B: \"Yes, we accept all major cards.\"", "espanol": "Sí, aceptamos todas las tarjetas principales.", "explicacion": "Indica que aceptan Visa, Mastercard, etc." },
+    { "ingles": "A: \"Great. We'd like to split the bill.\"", "espanol": "Genial. Nos gustaría dividir la cuenta.", "explicacion": "'Split the bill' significa que cada uno paga una parte." },
+    { "ingles": "B: \"No problem. I'll bring two separate checks.\"", "espanol": "Sin problema. Traeré dos cuentas separadas.", "explicacion": "Acción para dividir el cobro." }
+  ],
+  "ejercicios": [
+    { "pregunta": "¿Cómo pides la cuenta?", "respuesta": "Could we have the check, please?" },
+    { "pregunta": "¿Cómo preguntas si aceptan tarjetas?", "respuesta": "Do you take credit cards?" },
+    { "pregunta": "Traduce: \"Dividir la cuenta\".", "respuesta": "Split the bill." },
+    { "pregunta": "¿Qué significa 'separate checks'?", "respuesta": "Cuentas separadas." },
+    { "pregunta": "Traduce: \"Aceptamos las tarjetas principales\".", "respuesta": "We accept all major cards." },
+    { "pregunta": "¿Cómo dirías \"Ahora vuelvo con eso\"?", "respuesta": "I'll be right back with that." },
+    { "pregunta": "Traduce: \"Sin problema\".", "respuesta": "No problem." },
+    { "pregunta": "¿Cómo se dice \"cuenta\" en inglés americano?", "respuesta": "Check." },
+    { "pregunta": "Traduce: \"Nos gustaría...\".", "respuesta": "We'd like to..." },
+    { "pregunta": "¿Qué significa 'all major cards'?", "respuesta": "Todas las tarjetas principales." }
+  ],
+  "repaso": {
+    "vocabularioAnki": [
+      { "palabra": "Check / Bill", "traduccion": "La cuenta" },
+      { "palabra": "Credit cards", "traduccion": "Tarjetas de crédito" },
+      { "palabra": "Accept", "traduccion": "Aceptar" },
+      { "palabra": "Major cards", "traduccion": "Tarjetas principales" },
+      { "palabra": "Split the bill", "traduccion": "Dividir la cuenta" },
+      { "palabra": "Separate", "traduccion": "Separado" },
+      { "palabra": "Right back", "traduccion": "Vuelvo enseguida" },
+      { "palabra": "Great", "traduccion": "Genial" },
+      { "palabra": "No problem", "traduccion": "No hay problema" },
+      { "palabra": "Take (payment)", "traduccion": "Aceptar (pago)" }
+    ],
+    "nuevasConversaciones": [
+      {
+        "titulo": "Práctica: Pagando la cuenta",
+        "lineas": [
+          "A: \"Excuse me, ________________ (¿podría traernos la cuenta?)?\"",
+          "B: \"Sure, ________________ (ahora vuelvo).\"",
+          "A: \"________________ (¿Aceptan tarjetas)?\"",
+          "B: \"Yes, ________________ (todas las principales).\"",
+          "A: \"________________ (Genial). We want to ________________ (dividir la cuenta).\"",
+          "B: \"________________ (No hay problema). I'll bring ________________ (cuentas separadas).\""
+        ],
+        "respuestas": ["could we have the check", "I'll be right back", "Do you take cards", "all major cards", "Great", "split the bill", "No problem", "separate checks"]
+      }
+    ]
+  }
+}

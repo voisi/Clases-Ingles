@@ -1,0 +1,51 @@
+{
+  "id": "clase22",
+  "titulo": "Invitación a una fiesta",
+  "dialogo": [
+    { "ingles": "A: \"Hey! We’re having a dinner party this Saturday. You in?\"", "espanol": "¡Oye! Tendremos una cena este sábado. ¿Te apuntas?", "explicacion": "'You in?' es una forma corta de decir 'Are you in?' (¿te unes?)." },
+    { "ingles": "B: \"Oh, that sounds fun! I’d love to, but I already have plans.\"", "espanol": "¡Oh, eso suena divertido! Me encantaría, pero ya tengo planes.", "explicacion": "Estructura clásica para rechazar amablemente una invitación." },
+    { "ingles": "A: \"No worries! Maybe next time?\"", "espanol": "¡No te preocupes! ¿Tal vez la próxima?", "explicacion": "Respuesta comprensiva ante una negativa." },
+    { "ingles": "B: \"For sure! Let me know how it goes.\"", "espanol": "¡Seguro! Cuéntame cómo te va.", "explicacion": "'Let me know' es avisar o informar sobre algo." },
+    { "ingles": "A: \"Will do. Have a good one!\"", "espanol": "Lo haré. ¡Que pases un buen día!", "explicacion": "'Have a good one' es una despedida genérica muy popular." },
+    { "ingles": "B: \"You too!\"", "espanol": "¡Tú también!", "explicacion": "Respuesta recíproca al deseo." }
+  ],
+  "ejercicios": [
+    { "pregunta": "¿Cómo dirías \"¿Te apuntas?\"?", "respuesta": "You in?" },
+    { "pregunta": "Traduce: \"Eso suena divertido\".", "respuesta": "That sounds fun." },
+    { "pregunta": "¿Cómo dirías \"Me encantaría, pero...\"?", "respuesta": "I'd love to, but..." },
+    { "pregunta": "Traduce: \"Ya tengo planes\".", "respuesta": "I already have plans." },
+    { "pregunta": "¿Qué significa 'Maybe next time'?", "respuesta": "Tal vez la próxima vez." },
+    { "pregunta": "Traduce: \"Avísame cómo te va\".", "respuesta": "Let me know how it goes." },
+    { "pregunta": "¿Cómo dirías \"Que pases un buen día\"?", "respuesta": "Have a good one!" },
+    { "pregunta": "Traduce: \"Cena (fiesta)\".", "respuesta": "Dinner party." },
+    { "pregunta": "¿Qué significa 'Will do'?", "respuesta": "Lo haré." },
+    { "pregunta": "Traduce: \"Sin preocupaciones\" (No te preocupes).", "respuesta": "No worries." }
+  ],
+  "repaso": {
+    "vocabularioAnki": [
+      { "palabra": "Dinner party", "traduccion": "Cena (evento)" },
+      { "palabra": "You in?", "traduccion": "¿Te apuntas? / ¿Te unes?" },
+      { "palabra": "Sounds fun", "traduccion": "Suena divertido" },
+      { "palabra": "Already", "traduccion": "Ya" },
+      { "palabra": "Maybe", "traduccion": "Tal vez / Quizás" },
+      { "palabra": "Let me know", "traduccion": "Avísame" },
+      { "palabra": "How it goes", "traduccion": "Cómo va / qué tal sale" },
+      { "palabra": "Will do", "traduccion": "Lo haré" },
+      { "palabra": "Have a good one", "traduccion": "Que pases un buen día" },
+      { "palabra": "Plans", "traduccion": "Planes" }
+    ],
+    "nuevasConversaciones": [
+      {
+        "titulo": "Práctica: Invitación al cine",
+        "lineas": [
+          "A: \"We're going to the movies tonight. ________________ (¿Te apuntas?)?\"",
+          "B: \"________________ (Eso suena divertido), but ________________ (ya tengo planes).\"",
+          "A: \"________________ (No te preocupes). ________________ (Tal vez la próxima).\"",
+          "B: \"________________ (Seguro). ________________ (Avísame) what movie you watch.\"",
+          "A: \"________________ (Lo haré). ________________ (Que pases un buen día).\""
+        ],
+        "respuestas": ["You in", "That sounds fun", "I already have plans", "No worries", "Maybe next time", "For sure", "Let me know", "Will do", "Have a good one"]
+      }
+    ]
+  }
+}

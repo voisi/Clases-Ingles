@@ -1,0 +1,60 @@
+{
+  "id": "clase1",
+  "titulo": "Invitar a un amigo a salir",
+  "dialogo": [
+    { "ingles": "A: \"Hey, what's going on later?\"", "espanol": "Oye, ¿qué harás más tarde?", "explicacion": "Forma casual para preguntar planes inmediatos." },
+    { "ingles": "B: \"Nothing really. Why?\"", "espanol": "Nada en realidad. ¿Por?", "explicacion": "'Nothing really' suaviza la respuesta, suena más natural." },
+    { "ingles": "A: \"Some of us are heading out to this new bar.\"", "espanol": "Varios vamos a ir a este nuevo bar.", "explicacion": "'Heading out' es salir hacia un lugar." },
+    { "ingles": "B: \"Oh yeah? Where at?\"", "espanol": "¿Ah sí? ¿En dónde?", "explicacion": "Añadir 'at' al final es común en inglés hablado." },
+    { "ingles": "A: \"It's downtown. You should come.\"", "espanol": "Es en el centro. Deberías venir.", "explicacion": "Invitación directa usando 'should'." },
+    { "ingles": "B: \"I'm kinda tired. Maybe next time?\"", "espanol": "Estoy algo cansado. ¿Tal vez la próxima?", "explicacion": "'Kinda' = kind of (un poco)." },
+    { "ingles": "A: \"Come on! It'll be fun.\"", "espanol": "¡Anda! Será divertido.", "explicacion": "'Come on' se usa para persuadir." },
+    { "ingles": "B: \"Alright, alright. What time are you guys leaving?\"", "espanol": "Vale. ¿A qué hora se van?", "explicacion": "'You guys' = ustedes." },
+    { "ingles": "A: \"Probably around 9ish.\"", "espanol": "Probablemente como a las 9 y algo.", "explicacion": "'-ish' significa aproximadamente." },
+    { "ingles": "B: \"Okay, I'll meet you there.\"", "espanol": "Vale, los veo allá.", "explicacion": "Significa que se encuentran en el lugar." }
+  ],
+  "ejercicios": [
+    { "pregunta": "¿Cómo dirías casualmente: \"Oye, ¿qué harás más tarde?\"", "respuesta": "Hey, what's going on later?" },
+    { "pregunta": "¿Cómo dirías: \"Probablemente como a las 9 y algo\"?", "respuesta": "Probably around 9ish." },
+    { "pregunta": "Traduce al inglés: \"Varios vamos a ir a este nuevo bar.\"", "respuesta": "Some of us are heading out to this new bar." },
+    { "pregunta": "¿Cómo preguntarías informalmente: \"¿En dónde?\" (con preposición al final)?", "respuesta": "Where at?" },
+    { "pregunta": "Traduce: \"Deberías venir.\"", "respuesta": "You should come." },
+    { "pregunta": "¿Cómo dirías en inglés coloquial: \"Estoy un poco cansado\"?", "respuesta": "I'm kinda tired." },
+    { "pregunta": "¿Qué expresión inglesa usarías para decir: \"¡Anda! Será divertido.\"?", "respuesta": "Come on! It'll be fun." },
+    { "pregunta": "Traduce: \"¿A qué hora se van ustedes?\"", "respuesta": "What time are you guys leaving?" },
+    { "pregunta": "¿Cómo dirías: \"Vale, los veo allá.\"?", "respuesta": "Okay, I'll meet you there." },
+    { "pregunta": "¿Qué significa \"Nothing really\" en una conversación casual?", "respuesta": "Nada en realidad." }
+  ],
+  "repaso": {
+    "vocabularioAnki": [
+      { "palabra": "What's going on later?", "traduccion": "¿Qué vas a hacer más tarde?" },
+      { "palabra": "Nothing really", "traduccion": "Nada en realidad" },
+      { "palabra": "Heading out", "traduccion": "Saliendo hacia" },
+      { "palabra": "Where at?", "traduccion": "¿En dónde exactamente?" },
+      { "palabra": "Downtown", "traduccion": "El centro" },
+      { "palabra": "You should come", "traduccion": "Deberías venir" },
+      { "palabra": "Kinda tired", "traduccion": "Un poco cansado" },
+      { "palabra": "Maybe next time", "traduccion": "Tal vez la próxima" },
+      { "palabra": "9ish", "traduccion": "A las 9 y algo" },
+      { "palabra": "Meet you there", "traduccion": "Te veo allá" }
+    ],
+    "nuevasConversaciones": [
+      {
+        "titulo": "Práctica: El Cine",
+        "lineas": [
+          "A: \"Hey! ________________ (¿Qué harás más tarde?)?\"",
+          "B: \"________________ (Nada en realidad). Just watching TV.\"",
+          "A: \"I am ________________ (saliendo) to the cinema.\"",
+          "B: \"Oh cool! ________________ (¿En dónde exactamente?)?\"",
+          "A: \"It's the one ________________ (en el centro). ________________ (Deberías venir).\"",
+          "B: \"I don't know. I'm ________________ (un poco cansado).\"",
+          "A: \"________________ (¡Anda!)! The movie is great.\"",
+          "B: \"Okay. What time ________________ (se van ustedes)?\"",
+          "A: \"________________ (Como a las 7 y algo).\"",
+          "B: \"Perfect, ________________ (te veo allá).\""
+        ],
+        "respuestas": ["What's going on later", "Nothing really", "heading out", "Where at", "downtown", "You should come", "kinda tired", "Come on", "are you guys leaving", "7ish", "I'll meet you"]
+      }
+    ]
+  }
+}

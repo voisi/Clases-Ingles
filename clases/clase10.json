@@ -1,0 +1,52 @@
+{
+  "id": "clase10",
+  "titulo": "Postre y Café",
+  "dialogo": [
+    { "ingles": "A: \"Did you enjoy your meal?\"", "espanol": "¿Disfrutaron su comida?", "explicacion": "Pregunta de cortesía al final del plato principal." },
+    { "ingles": "B: \"Yes, it was delicious.\"", "espanol": "Sí, estuvo delicioso.", "explicacion": "Respuesta positiva común." },
+    { "ingles": "A: \"Would you like to see the dessert menu?\"", "espanol": "¿Les gustaría ver el menú de postres?", "explicacion": "'Dessert' se pronuncia con énfasis en la segunda sílaba." },
+    { "ingles": "B: \"I'm pretty full, but I might have coffee.\"", "espanol": "Estoy bastante lleno, pero podría tomar un café.", "explicacion": "'Pretty full' es estar muy satisfecho de comida." },
+    { "ingles": "A: \"We have espresso, latte, and cappuccino.\"", "espanol": "Tenemos espresso, latte y cappuccino.", "explicacion": "Lista de opciones de café." },
+    { "ingles": "B: \"I'll take a latte, please.\"", "espanol": "Tomaré un latte, por favor.", "explicacion": "'I'll take' es otra forma de pedir." },
+    { "ingles": "A: \"Coming right up.\"", "espanol": "Enseguida sale.", "explicacion": "Expresión para indicar que el pedido llega pronto." }
+  ],
+  "ejercicios": [
+    { "pregunta": "¿Cómo preguntas: \"¿Disfrutaron su comida?\"?", "respuesta": "Did you enjoy your meal?" },
+    { "pregunta": "Traduce: \"Estuvo delicioso\".", "respuesta": "It was delicious." },
+    { "pregunta": "¿Cómo se dice \"menú de postres\"?", "respuesta": "Dessert menu." },
+    { "pregunta": "Traduce: \"Estoy bastante lleno\".", "respuesta": "I'm pretty full." },
+    { "pregunta": "¿Qué significa 'might' en \"I might have coffee\"?", "respuesta": "Podría / Tal vez." },
+    { "pregunta": "Traduce: \"Tomaré un latte\".", "respuesta": "I'll take a latte." },
+    { "pregunta": "¿Qué significa 'Coming right up'?", "respuesta": "Sale enseguida / Ya se lo traigo." },
+    { "pregunta": "Traduce: \"¿Le gustaría ver...?\"", "respuesta": "Would you like to see...?" },
+    { "pregunta": "¿Cómo se dice \"comida\" (el acto de comer)?", "respuesta": "Meal." },
+    { "pregunta": "Traduce: \"Tenemos espresso\".", "respuesta": "We have espresso." }
+  ],
+  "repaso": {
+    "vocabularioAnki": [
+      { "palabra": "Enjoy", "traduccion": "Disfrutar" },
+      { "palabra": "Meal", "traduccion": "Comida" },
+      { "palabra": "Delicious", "traduccion": "Delicioso" },
+      { "palabra": "Dessert", "traduccion": "Postre" },
+      { "palabra": "Pretty full", "traduccion": "Bastante lleno" },
+      { "palabra": "I might", "traduccion": "Podría / Quizás" },
+      { "palabra": "I'll take", "traduccion": "Tomaré" },
+      { "palabra": "Coming right up", "traduccion": "Enseguida sale" },
+      { "palabra": "Latte", "traduccion": "Café con leche (tipo latte)" },
+      { "palabra": "Menu", "traduccion": "Menú / Carta" }
+    ],
+    "nuevasConversaciones": [
+      {
+        "titulo": "Práctica: El postre",
+        "lineas": [
+          "A: \"________________ (¿Disfrutó su comida?), sir?\"",
+          "B: \"Yes, ________________ (estuvo delicioso).\"",
+          "A: \"________________ (¿Le gustaría ver) the ________________ (menú de postres)?\"",
+          "B: \"No thanks, ________________ (estoy bastante lleno). But ________________ (podría tomar) some tea.\"",
+          "A: \"Sure, ________________ (tomaré) your order. ________________ (Enseguida sale).\""
+        ],
+        "respuestas": ["Did you enjoy your meal", "it was delicious", "Would you like to see", "dessert menu", "I'm pretty full", "I might have", "I'll take", "Coming right up"]
+      }
+    ]
+  }
+}

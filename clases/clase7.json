@@ -1,0 +1,58 @@
+{
+  "id": "clase7",
+  "titulo": "En el restaurante",
+  "dialogo": [
+    { "ingles": "A: \"Can I get you guys started with something to drink?\"", "espanol": "¿Puedo traerles algo de beber para empezar?", "explicacion": "Frase típica de meseros para iniciar el servicio." },
+    { "ingles": "B: \"Just some water for now, please.\"", "espanol": "Solo algo de agua por ahora, por favor.", "explicacion": "'For now' indica que pedirán más cosas luego." },
+    { "ingles": "A: \"Sure. Bottled or tap water?\"", "espanol": "Claro. ¿Agua embotellada o del grifo?", "explicacion": "'Tap water' es agua de la llave, común en muchos países." },
+    { "ingles": "B: \"Tap is fine. Do you have any appetizers?\"", "espanol": "De la llave está bien. ¿Tienen algún aperitivo?", "explicacion": "'Appetizers' son las entradas o botanas." },
+    { "ingles": "A: \"Yes, the nachos and the cheese sticks are very popular.\"", "espanol": "Sí, los nachos y los palitos de queso son muy populares.", "explicacion": "Recomendación del mesero." },
+    { "ingles": "B: \"Let's do the cheese sticks then.\"", "espanol": "Pidamos los palitos de queso entonces.", "explicacion": "'Let's do...' es una forma común de elegir un plato." },
+    { "ingles": "A: \"Great choice. Would you like lemon with your water?\"", "espanol": "Gran elección. ¿Le gustaría limón con su agua?", "explicacion": "Pregunta de servicio adicional." },
+    { "ingles": "B: \"Yes, please. That would be great.\"", "espanol": "Sí, por favor. Eso sería genial.", "explicacion": "Aceptación cortés." },
+    { "ingles": "A: \"Perfect. I'll bring those out in a moment.\"", "espanol": "Perfecto. Los traeré en un momento.", "explicacion": "'Bring out' se usa para servir la comida a la mesa." },
+    { "ingles": "B: \"Thank you!\"", "espanol": "¡Gracias!", "explicacion": "Cierre de la interacción." }
+  ],
+  "ejercicios": [
+    { "pregunta": "¿Cómo pregunta un mesero qué desean beber?", "respuesta": "Can I get you started with something to drink?" },
+    { "pregunta": "Traduce: \"Solo agua por ahora\".", "respuesta": "Just water for now." },
+    { "pregunta": "¿Qué es 'tap water'?", "respuesta": "Agua del grifo / de la llave." },
+    { "pregunta": "Traduce: \"¿Tienen algún aperitivo?\"", "respuesta": "Do you have any appetizers?" },
+    { "pregunta": "¿Cómo dirías \"Pidamos los nachos\"?", "respuesta": "Let's do the nachos." },
+    { "pregunta": "Traduce: \"Gran elección\".", "respuesta": "Great choice." },
+    { "pregunta": "¿Cómo se dice 'embotellada' en inglés?", "respuesta": "Bottled." },
+    { "pregunta": "Traduce: \"Los traeré en un momento\".", "respuesta": "I'll bring those out in a moment." },
+    { "pregunta": "¿Cómo dirías \"Eso sería genial\"?", "respuesta": "That would be great." },
+    { "pregunta": "Traduce: \"¿Desea limón con su agua?\"", "respuesta": "Would you like lemon with your water?" }
+  ],
+  "repaso": {
+    "vocabularioAnki": [
+      { "palabra": "Get you started", "traduccion": "Para empezar (en servicio)" },
+      { "palabra": "Tap water", "traduccion": "Agua de la llave" },
+      { "palabra": "Bottled water", "traduccion": "Agua embotellada" },
+      { "palabra": "Appetizers", "traduccion": "Aperitivos / Entradas" },
+      { "palabra": "Great choice", "traduccion": "Gran elección" },
+      { "palabra": "Bring out", "traduccion": "Traer / Sacar (comida)" },
+      { "palabra": "In a moment", "traduccion": "En un momento" },
+      { "palabra": "Cheese sticks", "traduccion": "Palitos de queso" },
+      { "palabra": "For now", "traduccion": "Por ahora" },
+      { "palabra": "Lemon", "traduccion": "Limón" }
+    ],
+    "nuevasConversaciones": [
+      {
+        "titulo": "Práctica: Pidiendo la entrada",
+        "lineas": [
+          "A: \"Good evening. Can I ________________ (traerles algo de beber) para empezar?\"",
+          "B: \"Yes, ________________ (solo agua por ahora).\"",
+          "A: \"________________ (¿De la llave o embotellada?)?\"",
+          "B: \"________________ (De la llave está bien). Do you have ________________ (aperitivos)?\"",
+          "A: \"Yes, the nachos are great.\"",
+          "B: \"Okay, ________________ (pidamos los nachos entonces).\"",
+          "A: \"________________ (Gran elección). I'll ________________ (los traeré) in a moment.\"",
+          "B: \"________________ (Gracias).\""
+        ],
+        "respuestas": ["get you something to drink", "just water for now", "Tap or bottled", "Tap is fine", "appetizers", "let's do the nachos then", "Great choice", "bring those out", "Thank you"]
+      }
+    ]
+  }
+}

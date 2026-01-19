@@ -1,0 +1,56 @@
+{
+  "id": "clase18",
+  "titulo": "Pidiendo un favor",
+  "dialogo": [
+    { "ingles": "A: \"Hey, can I ask you a favor?\"", "espanol": "Oye, ¿te puedo pedir un favor?", "explicacion": "Apertura directa para solicitar ayuda." },
+    { "ingles": "B: \"Yeah, sure. What's up?\"", "espanol": "Sí, claro. ¿Qué pasa?", "explicacion": "Respuesta abierta para escuchar la petición." },
+    { "ingles": "A: \"Can you give me a ride to the airport tomorrow?\"", "espanol": "¿Me puedes llevar al aeropuerto mañana?", "explicacion": "'Give a ride' es llevar a alguien en vehículo." },
+    { "ingles": "B: \"What time?\"", "espanol": "¿A qué hora?", "explicacion": "Pregunta de logística." },
+    { "ingles": "A: \"My flight's at 6, so like 4:30?\"", "espanol": "Mi vuelo es a las 6, ¿así que como a las 4:30?", "explicacion": "Se usa 'so' para deducir la hora de recogida." },
+    { "ingles": "B: \"Oof, that's early. But yeah, I got you.\"", "espanol": "Uf, eso es temprano. Pero sí, cuenta conmigo.", "explicacion": "'I got you' significa 'yo te ayudo' o 'te cubro'." },
+    { "ingles": "A: \"Thanks! I owe you one.\"", "espanol": "¡Gracias! Te debo una.", "explicacion": "'I owe you one' se usa cuando alguien te hace un favor." },
+    { "ingles": "B: \"No worries. Just buy me coffee or something.\"", "espanol": "No hay problema. Solo cómprame un café o algo.", "explicacion": "Forma juguetona de quitar importancia al favor." },
+    { "ingles": "A: \"Deal.\"", "espanol": "Hecho / Trato.", "explicacion": "Cierre de acuerdo." }
+  ],
+  "ejercicios": [
+    { "pregunta": "¿Cómo dices: \"¿Te puedo pedir un favor?\"?", "respuesta": "Can I ask you a favor?" },
+    { "pregunta": "Traduce: \"Llevar al aeropuerto\" (en auto).", "respuesta": "Give a ride to the airport." },
+    { "pregunta": "¿Cómo dirías \"Te debo una\"?", "respuesta": "I owe you one." },
+    { "pregunta": "Traduce: \"Cuenta conmigo\" o \"Te tengo\".", "respuesta": "I got you." },
+    { "pregunta": "¿Cómo se dice \"vuelo\"?", "respuesta": "Flight." },
+    { "pregunta": "Traduce: \"Eso es temprano\".", "respuesta": "That's early." },
+    { "pregunta": "¿Qué significa 'Deal'?", "respuesta": "Trato / Hecho." },
+    { "pregunta": "Traduce: \"Solo cómprame un café\".", "respuesta": "Just buy me a coffee." },
+    { "pregunta": "¿Cómo dirías \"Qué pasa\" de forma casual?", "respuesta": "What's up?" },
+    { "pregunta": "Traduce: \"Mañana\".", "respuesta": "Tomorrow." }
+  ],
+  "repaso": {
+    "vocabularioAnki": [
+      { "palabra": "Ask a favor", "traduccion": "Pedir un favor" },
+      { "palabra": "Give a ride", "traduccion": "Llevar / Dar un aventón" },
+      { "palabra": "Airport", "traduccion": "Aeropuerto" },
+      { "palabra": "Flight", "traduccion": "Vuelo" },
+      { "palabra": "Early", "traduccion": "Temprano" },
+      { "palabra": "I got you", "traduccion": "Te ayudo / Cuenta conmigo" },
+      { "palabra": "I owe you one", "traduccion": "Te debo una" },
+      { "palabra": "Deal", "traduccion": "Trato" },
+      { "palabra": "Oof", "traduccion": "Uf (expresión de esfuerzo/sorpresa)" },
+      { "palabra": "So like...", "traduccion": "Entonces como a las..." }
+    ],
+    "nuevasConversaciones": [
+      {
+        "titulo": "Práctica: Aventón al trabajo",
+        "lineas": [
+          "A: \"Hey, ________________ (¿te puedo pedir un favor?)?\"",
+          "B: \"Sure, ________________ (¿qué pasa?)?\"",
+          "A: \"My car is broken. Can you ________________ (llevarme) to work?\"",
+          "B: \"Yes, ________________ (cuenta conmigo). What time?\"",
+          "A: \"At 8?\"",
+          "B: \"Okay. ________________ (Trato).\"",
+          "A: \"Thanks, ________________ (te debo una).\""
+        ],
+        "respuestas": ["can I ask you a favor", "what's up", "give me a ride", "I got you", "Deal", "I owe you one"]
+      }
+    ]
+  }
+}

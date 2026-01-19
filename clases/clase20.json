@@ -1,0 +1,56 @@
+{
+  "id": "clase20",
+  "titulo": "Ordenando un café especial",
+  "dialogo": [
+    { "ingles": "A: \"Hi there!\"", "espanol": "¡Hola!", "explicacion": "Saludo amistoso e informal." },
+    { "ingles": "B: \"Hey! What can I get you?\"", "espanol": "¡Hola! ¿Qué le traigo?", "explicacion": "'What can I get you' es la forma de preguntar qué desea el cliente." },
+    { "ingles": "A: \"I’d like a large oat milk latte and a blueberry muffin.\"", "espanol": "Me gustaría un latte grande con leche de avena y un muffin de arándanos.", "explicacion": "'Oat milk' es leche de avena." },
+    { "ingles": "B: \"Sure! Anything else?\"", "espanol": "¡Claro! ¿Algo más?", "explicacion": "Verificación de pedidos adicionales." },
+    { "ingles": "A: \"Hmm, actually—make that a cold brew instead.\"", "espanol": "Hmm, de hecho... que sea un 'cold brew' en su lugar.", "explicacion": "'Instead' se usa para indicar un cambio de opinión o sustitución." },
+    { "ingles": "B: \"Got it. Cold brew and a blueberry muffin. That’ll be $8.75.\"", "espanol": "Entendido. Un 'cold brew' y un muffin de arándanos. Serán $8.75.", "explicacion": "Confirmación del precio final." },
+    { "ingles": "A: \"Cool. Can I get that to go?\"", "espanol": "Genial. ¿Me lo pones para llevar?", "explicacion": "'To go' significa que no se consumirá en el local." },
+    { "ingles": "B: \"Absolutely. Name for the order?\"", "espanol": "Absolutamente. ¿Nombre para el pedido?", "explicacion": "Pregunta común en cafeterías modernas para identificar el vaso." },
+    { "ingles": "A: \"Lilibeth.\"", "espanol": "Lilibeth.", "explicacion": "Nombre del cliente." },
+    { "ingles": "B: \"Alright, Lilibeth! It’ll be ready in just a sec.\"", "espanol": "¡Muy bien, Lilibeth! Estará listo en un segundo.", "explicacion": "'In just a sec' enfatiza que la espera será mínima." }
+  ],
+  "ejercicios": [
+    { "pregunta": "¿Cómo dirías \"para llevar\"?", "respuesta": "To go." },
+    { "pregunta": "Traduce: \"Leche de avena\".", "respuesta": "Oat milk." },
+    { "pregunta": "¿Cómo dirías \"en su lugar\" al cambiar tu orden?", "respuesta": "Instead." },
+    { "pregunta": "Traduce: \"¿Algo más?\"", "respuesta": "Anything else?" },
+    { "pregunta": "¿Qué significa 'Cold brew'?", "respuesta": "Café extraído en frío." },
+    { "pregunta": "Traduce: \"En un segundo\".", "respuesta": "In just a sec." },
+    { "pregunta": "¿Cómo pides un muffin de arándanos?", "respuesta": "A blueberry muffin." },
+    { "pregunta": "Traduce: \"Que sea un...\" (para cambiar la orden).", "respuesta": "Make that a..." },
+    { "pregunta": "¿Cómo dirías \"¿Qué le traigo?\"", "respuesta": "What can I get you?" },
+    { "pregunta": "Traduce: \"Nombre para el pedido\".", "respuesta": "Name for the order." }
+  ],
+  "repaso": {
+    "vocabularioAnki": [
+      { "palabra": "Oat milk", "traduccion": "Leche de avena" },
+      { "palabra": "Muffin", "traduccion": "Muffin / Panqué" },
+      { "palabra": "Instead", "traduccion": "En su lugar / En vez de eso" },
+      { "palabra": "To go", "traduccion": "Para llevar" },
+      { "palabra": "In a sec", "traduccion": "En un segundo" },
+      { "palabra": "Ready", "traduccion": "Listo" },
+      { "palabra": "Actually", "traduccion": "De hecho / En realidad" },
+      { "palabra": "Blueberry", "traduccion": "Arándano" },
+      { "palabra": "Large", "traduccion": "Grande" },
+      { "palabra": "Cold brew", "traduccion": "Café frío" }
+    ],
+    "nuevasConversaciones": [
+      {
+        "titulo": "Práctica: Cambio de opinión",
+        "lineas": [
+          "A: \"I ________________ (me gustaría) a latte ________________ (para llevar).\"",
+          "B: \"Sure. ________________ (¿Algo más?)?\"",
+          "A: \"________________ (De hecho)... ________________ (que sea) an iced tea ________________ (en su lugar).\"",
+          "B: \"Got it. ________________ (¿Nombre para el pedido?)?\"",
+          "A: \"Marc. It'll be ________________ (listo en un segundo), right?\"",
+          "B: \"Yes!\""
+        ],
+        "respuestas": ["I'd like", "to go", "Anything else", "Actually", "make that", "instead", "Name for the order", "ready in a sec"]
+      }
+    ]
+  }
+}

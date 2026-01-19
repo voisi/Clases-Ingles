@@ -1,0 +1,56 @@
+{
+  "id": "clase17",
+  "titulo": "Pidiendo aperitivos",
+  "dialogo": [
+    { "ingles": "A: \"Can I get you guys started with something to drink?\"", "espanol": "¿Les traigo algo de beber para empezar?", "explicacion": "Frase de apertura común en servicio." },
+    { "ingles": "B: \"Just some water for now, please.\"", "espanol": "Solo algo de agua por ahora, por favor.", "explicacion": "'Just' suaviza la petición." },
+    { "ingles": "A: \"Sure. Bottled or tap water?\"", "espanol": "Claro. ¿Agua embotellada o del grifo?", "explicacion": "'Tap' es el grifo de agua." },
+    { "ingles": "B: \"Tap is fine. Do you have any appetizers?\"", "espanol": "Del grifo está bien. ¿Tienen algunos aperitivos?", "explicacion": "'Appetizers' son las entradas." },
+    { "ingles": "A: \"Yes, the nachos and the cheese sticks are very popular.\"", "espanol": "Sí, los nachos y los deditos de queso son muy populares.", "explicacion": "Sugerencias del menú." },
+    { "ingles": "B: \"Let's do the cheese sticks then.\"", "espanol": "Pidamos los deditos de queso entonces.", "explicacion": "Uso de 'Let's do' para tomar una decisión." },
+    { "ingles": "A: \"Great choice. Would you like lemon with your water?\"", "espanol": "Gran elección. ¿Le gustaría limón con su agua?", "explicacion": "Detalle de servicio." },
+    { "ingles": "B: \"Yes, please. That would be great.\"", "espanol": "Sí, por favor. Eso sería genial.", "explicacion": "Aceptación amable." },
+    { "ingles": "A: \"Perfect. I'll bring those out in a moment.\"", "espanol": "Perfecto. Los traeré en un momento.", "explicacion": "'Bring those out' se refiere a sacar los platos de cocina." },
+    { "ingles": "B: \"Thank you!\"", "espanol": "¡Gracias!", "explicacion": "Cierre cortés." }
+  ],
+  "ejercicios": [
+    { "pregunta": "¿Cómo dirías \"Agua del grifo\"?", "respuesta": "Tap water." },
+    { "pregunta": "Traduce: \"Aperitivos\".", "respuesta": "Appetizers." },
+    { "pregunta": "¿Cómo pides agua \"por ahora\"?", "respuesta": "For now." },
+    { "pregunta": "Traduce: \"Gran elección\".", "respuesta": "Great choice." },
+    { "pregunta": "¿Cómo se dice \"embotellada\"?", "respuesta": "Bottled." },
+    { "pregunta": "Traduce: \"En un momento\".", "respuesta": "In a moment." },
+    { "pregunta": "¿Qué significa 'Let's do the...'?", "respuesta": "Pidamos el/la..." },
+    { "pregunta": "Traduce: \"¿Le gustaría limón?\"", "respuesta": "Would you like lemon?" },
+    { "pregunta": "¿Cómo dirías \"Para empezar\"?", "respuesta": "Get started." },
+    { "pregunta": "Traduce: \"Deditos de queso\".", "respuesta": "Cheese sticks." }
+  ],
+  "repaso": {
+    "vocabularioAnki": [
+      { "palabra": "Started", "traduccion": "Empezado / Para empezar" },
+      { "palabra": "Tap water", "traduccion": "Agua del grifo" },
+      { "palabra": "Bottled water", "traduccion": "Agua embotellada" },
+      { "palabra": "Appetizers", "traduccion": "Entradas / Aperitivos" },
+      { "palabra": "Popular", "traduccion": "Popular / Famoso" },
+      { "palabra": "Cheese sticks", "traduccion": "Deditos de queso" },
+      { "palabra": "Great choice", "traduccion": "Gran elección" },
+      { "palabra": "Lemon", "traduccion": "Limón" },
+      { "palabra": "Bring out", "traduccion": "Traer / Sacar" },
+      { "palabra": "In a moment", "traduccion": "En un momento" }
+    ],
+    "nuevasConversaciones": [
+      {
+        "titulo": "Práctica: Ordenando entradas",
+        "lineas": [
+          "A: \"Can I ________________ (traerles algo de beber) to start?\"",
+          "B: \"________________ (Agua del grifo) is fine.\"",
+          "A: \"Okay. Any ________________ (aperitivos)?\"",
+          "B: \"The nachos are ________________ (populares), right? ________________ (Pidamos esos) then.\"",
+          "A: \"________________ (Gran elección). ________________ (¿Le gustaría limón)?\"",
+          "B: \"Yes, ________________ (eso sería genial).\""
+        ],
+        "respuestas": ["get you something to drink", "Tap water", "appetizers", "popular", "Let's do those", "Great choice", "Would you like lemon", "that would be great"]
+      }
+    ]
+  }
+}

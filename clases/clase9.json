@@ -1,0 +1,50 @@
+{
+  "id": "clase9",
+  "titulo": "Atención durante la comida",
+  "dialogo": [
+    { "ingles": "A: \"How is everything?\"", "espanol": "¿Cómo está todo?", "explicacion": "Pregunta común del personal para asegurar la satisfacción." },
+    { "ingles": "B: \"Everything is great, thank you.\"", "espanol": "Todo está genial, gracias.", "explicacion": "Respuesta estándar positiva." },
+    { "ingles": "A: \"Can I get you anything else?\"", "espanol": "¿Puedo traerle algo más?", "explicacion": "Ofrecimiento de servicio adicional." },
+    { "ingles": "B: \"Actually, could we get some more napkins?\"", "espanol": "De hecho, ¿podría traernos más servilletas?", "explicacion": "'Actually' se usa para introducir una petición o corrección." },
+    { "ingles": "A: \"Of course. I'll bring them right away.\"", "espanol": "Por supuesto. Las traeré enseguida.", "explicacion": "'Right away' significa de inmediato." },
+    { "ingles": "B: \"Thanks!\"", "espanol": "¡Gracias!", "explicacion": "Agradecimiento breve." }
+  ],
+  "ejercicios": [
+    { "pregunta": "¿Cómo preguntas si todo está bien con la comida?", "respuesta": "How is everything?" },
+    { "pregunta": "Traduce: \"¿Puedo traerle algo más?\"", "respuesta": "Can I get you anything else?" },
+    { "pregunta": "¿Cómo se dice \"servilletas\" en inglés?", "respuesta": "Napkins." },
+    { "pregunta": "Traduce: \"Enseguida\".", "respuesta": "Right away." },
+    { "pregunta": "¿Cómo dirías \"De hecho\"?", "respuesta": "Actually." },
+    { "pregunta": "Traduce: \"Todo está genial\".", "respuesta": "Everything is great." },
+    { "pregunta": "¿Cómo pides algo educadamente?", "respuesta": "Could we get...?" },
+    { "pregunta": "Traduce: \"Por supuesto\".", "respuesta": "Of course." },
+    { "pregunta": "¿Qué significa 'right away'?", "respuesta": "Inmediatamente / Enseguida." },
+    { "pregunta": "Traduce: \"Más servilletas\".", "respuesta": "More napkins." }
+  ],
+  "repaso": {
+    "vocabularioAnki": [
+      { "palabra": "How is everything?", "traduccion": "¿Cómo está todo?" },
+      { "palabra": "Great", "traduccion": "Genial / Excelente" },
+      { "palabra": "Anything else", "traduccion": "Algo más" },
+      { "palabra": "Actually", "traduccion": "En realidad / De hecho" },
+      { "palabra": "Napkins", "traduccion": "Servilletas" },
+      { "palabra": "Of course", "traduccion": "Por supuesto" },
+      { "palabra": "Right away", "traduccion": "Enseguida" },
+      { "palabra": "Bring", "traduccion": "Traer" },
+      { "palabra": "Could we get", "traduccion": "¿Podríamos tener / nos trae?" },
+      { "palabra": "Thanks", "traduccion": "Gracias" }
+    ],
+    "nuevasConversaciones": [
+      {
+        "titulo": "Práctica: Pidiendo servilletas",
+        "lineas": [
+          "A: \"Excuse me, ________________ (¿cómo está todo?)?\"",
+          "B: \"________________ (Todo está genial), but ________________ (de hecho), ________________ (¿podríamos tener) some ________________ (servilletas)?\"",
+          "A: \"________________ (Por supuesto). I'll ________________ (las traeré) ________________ (enseguida).\"",
+          "B: \"________________ (Gracias). ________________ (¿Algo más?)? No, that's it.\""
+        ],
+        "respuestas": ["how is everything", "Everything is great", "actually", "could we get", "napkins", "Of course", "bring them", "right away", "Thanks", "Anything else"]
+      }
+    ]
+  }
+}

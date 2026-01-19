@@ -1,0 +1,56 @@
+{
+  "id": "clase19",
+  "titulo": "Ordenando comida a domicilio",
+  "dialogo": [
+    { "ingles": "A: \"Hey, is this Luigi’s Pizza?\"", "espanol": "Oye, ¿es esta la Pizzería Luigi?", "explicacion": "Forma de confirmar que llamaste al lugar correcto." },
+    { "ingles": "B: \"Yeah, it is. How can I help you?\"", "espanol": "Sí, lo es. ¿En qué puedo ayudarle?", "explicacion": "Saludo estándar de atención al cliente." },
+    { "ingles": "A: \"Hi! I’d like to order for delivery.\"", "espanol": "¡Hola! Me gustaría pedir a domicilio.", "explicacion": "'Delivery' es el servicio de entrega en casa." },
+    { "ingles": "B: \"Sure thing. What would you like?\"", "espanol": "Claro que sí. ¿Qué le gustaría?", "explicacion": "Invitación a tomar el pedido." },
+    { "ingles": "A: \"I’ll have a large pepperoni pizza and a garlic bread.\"", "espanol": "Tomaré una pizza grande de pepperoni y un pan de ajo.", "explicacion": "'Garlic bread' es un acompañamiento común." },
+    { "ingles": "B: \"Anything to drink?\"", "espanol": "¿Algo de beber?", "explicacion": "Venta sugestiva de bebidas." },
+    { "ingles": "A: \"Yeah, a two-liter soda, please.\"", "espanol": "Sí, un refresco de dos litros, por favor.", "explicacion": "Especificación del tamaño de la bebida." },
+    { "ingles": "B: \"Cool. That’ll be $24.50. What’s your address?\"", "espanol": "Genial. Serían $24.50. ¿Cuál es su dirección?", "explicacion": "'Address' es el domicilio para la entrega." },
+    { "ingles": "A: \"123 Oak Street, apartment 4B.\"", "espanol": "Calle Oak 123, apartamento 4B.", "explicacion": "Detalle de la ubicación." },
+    { "ingles": "B: \"Got it. Your food will be there in about 30 minutes.\"", "espanol": "Entendido. Su comida estará allí en unos 30 minutos.", "explicacion": "'In about' estima el tiempo de espera." }
+  ],
+  "ejercicios": [
+    { "pregunta": "¿Cómo dirías \"a domicilio\"?", "respuesta": "Delivery." },
+    { "pregunta": "Traduce: \"Me gustaría pedir\".", "respuesta": "I'd like to order." },
+    { "pregunta": "¿Cómo se dice \"pan de ajo\"?", "respuesta": "Garlic bread." },
+    { "pregunta": "Traduce: \"¿Cuál es su dirección?\"", "respuesta": "What's your address?" },
+    { "pregunta": "¿Cómo dirías \"Entendido\"?", "respuesta": "Got it." },
+    { "pregunta": "Traduce: \"En unos 30 minutos\".", "respuesta": "In about 30 minutes." },
+    { "pregunta": "¿Qué significa 'large'?", "respuesta": "Grande." },
+    { "pregunta": "Traduce: \"¿En qué puedo ayudarle?\"", "respuesta": "How can I help you?" },
+    { "pregunta": "¿Cómo pides una pizza grande?", "respuesta": "A large pizza." },
+    { "pregunta": "Traduce: \"Disfrute su comida\".", "respuesta": "Enjoy your meal." }
+  ],
+  "repaso": {
+    "vocabularioAnki": [
+      { "palabra": "Delivery", "traduccion": "Entrega a domicilio" },
+      { "palabra": "Large", "traduccion": "Grande" },
+      { "palabra": "Garlic bread", "traduccion": "Pan de ajo" },
+      { "palabra": "Soda", "traduccion": "Refresco / Gaseosa" },
+      { "palabra": "Address", "traduccion": "Dirección" },
+      { "palabra": "Apartment", "traduccion": "Apartamento" },
+      { "palabra": "About", "traduccion": "Cerca de / Aproximadamente" },
+      { "palabra": "Help", "traduccion": "Ayudar" },
+      { "palabra": "Order", "traduccion": "Pedir / Ordenar" },
+      { "palabra": "Pepperoni", "traduccion": "Pepperoni" }
+    ],
+    "nuevasConversaciones": [
+      {
+        "titulo": "Práctica: Pidiendo hamburguesas",
+        "lineas": [
+          "A: \"Hi, I ________________ (me gustaría pedir) for ________________ (domicilio).\"",
+          "B: \"Sure. ________________ (¿Qué le gustaría)?\"",
+          "A: \"Two ________________ (grandes) burgers and a ________________ (soda).\"",
+          "B: \"Got it. ________________ (¿Cuál es su dirección?)?\"",
+          "A: \"It's 45 Main St. ________________ (Apartamento) 2.\"",
+          "B: \"Okay. It'll be there ________________ (en unos) 20 minutes.\""
+        ],
+        "respuestas": ["I'd like to order", "delivery", "What would you like", "large", "soda", "What's your address", "Apartment", "in about"]
+      }
+    ]
+  }
+}

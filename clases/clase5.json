@@ -1,0 +1,54 @@
+{
+  "id": "clase5",
+  "titulo": "Cancelar planes",
+  "dialogo": [
+    { "ingles": "A: \"Hey, we still on for tonight?\"", "espanol": "Oye, ¿sigue en pie lo de esta noche?", "explicacion": "'Are we still on' se usa para confirmar un plan previo." },
+    { "ingles": "B: \"Ugh, I'm so sorry. I gotta bail.\"", "espanol": "Uf, lo siento mucho. Tengo que cancelar.", "explicacion": "'Bail' es slang para cancelar un compromiso a última hora." },
+    { "ingles": "A: \"Oh no! Everything okay?\"", "espanol": "¡Oh no! ¿Todo bien?", "explicacion": "Pregunta de cortesía tras una cancelación." },
+    { "ingles": "B: \"Yeah, something came up at work.\"", "espanol": "Sí, surgió algo en el trabajo.", "explicacion": "'Something came up' es la excusa estándar para imprevistos." },
+    { "ingles": "A: \"That sucks. No worries though.\"", "espanol": "Qué mal. No hay problema de todos modos.", "explicacion": "'That sucks' expresa empatía ante una mala situación." },
+    { "ingles": "B: \"Rain check?\"", "espanol": "¿Lo dejamos para otro día?", "explicacion": "'Rain check' es una expresión para posponer un plan para el futuro." },
+    { "ingles": "A: \"For sure. Just let me know when.\"", "espanol": "Claro. Solo avísame cuando.", "explicacion": "'For sure' es una forma de decir 'claro que sí'." },
+    { "ingles": "B: \"Will do. Thanks for understanding.\"", "espanol": "Lo haré. Gracias por entender.", "explicacion": "'Will do' es la forma corta de 'I will do it'." }
+  ],
+  "ejercicios": [
+    { "pregunta": "¿Cómo preguntarías: \"¿Sigue en pie nuestro plan?\"?", "respuesta": "Are we still on?" },
+    { "pregunta": "¿Qué significa 'I gotta bail'?", "respuesta": "Tengo que cancelar / retirarme." },
+    { "pregunta": "Traduce: \"Surgió algo\".", "respuesta": "Something came up." },
+    { "pregunta": "¿Cómo dirías \"Lo dejamos para la próxima\" (expresión idiomática)?", "respuesta": "Rain check?" },
+    { "pregunta": "Traduce: \"Qué mal\" o \"Es una pena\".", "respuesta": "That sucks." },
+    { "pregunta": "¿Cómo dices \"Claro que sí\" informalmente?", "respuesta": "For sure." },
+    { "pregunta": "Traduce: \"Solo avísame cuándo\".", "respuesta": "Just let me know when." },
+    { "pregunta": "¿Qué significa 'Will do'?", "respuesta": "Lo haré." },
+    { "pregunta": "Traduce: \"Gracias por entender\".", "respuesta": "Thanks for understanding." },
+    { "pregunta": "¿Cómo preguntas si todo está bien?", "respuesta": "Everything okay?" }
+  ],
+  "repaso": {
+    "vocabularioAnki": [
+      { "palabra": "Still on", "traduccion": "Sigue en pie / Confirmado" },
+      { "palabra": "Bail", "traduccion": "Cancelar / Abandonar un plan" },
+      { "palabra": "Something came up", "traduccion": "Algo surgió" },
+      { "palabra": "That sucks", "traduccion": "Qué mal / Qué mal rollo" },
+      { "palabra": "Rain check", "traduccion": "Posponer para otra ocasión" },
+      { "palabra": "For sure", "traduccion": "Seguro / Claro" },
+      { "palabra": "Will do", "traduccion": "Lo haré" },
+      { "palabra": "Let me know", "traduccion": "Avísame" },
+      { "palabra": "Ugh", "traduccion": "Expresión de disgusto o frustración" },
+      { "palabra": "No worries", "traduccion": "No te preocupes" }
+    ],
+    "nuevasConversaciones": [
+      {
+        "titulo": "Práctica: Cancelando el Café",
+        "lineas": [
+          "A: \"Hey! ________________ (¿Sigue en pie nuestro plan) for coffee?\"",
+          "B: \"I'm sorry, ________________ (tengo que cancelar).\"",
+          "A: \"Oh, ________________ (qué mal). ________________ (¿Todo bien?)?\"",
+          "B: \"Yes, but ________________ (algo surgió). ________________ (¿Lo dejamos para otro día?)?\"",
+          "A: \"________________ (Claro). ________________ (Solo avísame) when you're free.\"",
+          "B: \"________________ (Lo haré). Thanks!\""
+        ],
+        "respuestas": ["Are we still on", "I gotta bail", "that sucks", "Everything okay", "something came up", "Rain check", "For sure", "Just let me know", "Will do"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "clase4",
+  "titulo": "Ir por unos tacos",
+  "dialogo": [
+    { "ingles": "A: \"Hey, what's up?\"", "espanol": "Oye, ¿qué onda?", "explicacion": "Saludo informal estándar." },
+    { "ingles": "B: \"Not much. Just got off work.\"", "espanol": "No mucho. Acabo de salir del trabajo.", "explicacion": "'Got off work' es la frase común para terminar la jornada laboral." },
+    { "ingles": "A: \"Nice. Feel like doing something?\"", "espanol": "Bien. ¿Tienes ganas de hacer algo?", "explicacion": "'Feel like' se usa para expresar deseos o antojos." },
+    { "ingles": "B: \"Yeah, I could go for some food.\"", "espanol": "Sí, me vendría bien algo de comida.", "explicacion": "'Could go for' se usa para decir que algo te apetece mucho." },
+    { "ingles": "A: \"Cool. Wanna hit up that taco place?\"", "espanol": "Genial. ¿Quieres ir a ese lugar de tacos?", "explicacion": "'Hit up' es slang para visitar un lugar o contactar a alguien." },
+    { "ingles": "B: \"Oh man, yeah. I'm starving.\"", "espanol": "Cielos, sí. Me muero de hambre.", "explicacion": "'Starving' es más fuerte que 'hungry'." },
+    { "ingles": "A: \"Alright, I'll head over in a bit.\"", "espanol": "Vale, iré para allá en un rato.", "explicacion": "'Head over' significa dirigirse hacia un sitio." },
+    { "ingles": "B: \"Sounds good. I'll be ready.\"", "espanol": "Me parece bien. Estaré listo.", "explicacion": "Confirmación de disponibilidad." },
+    { "ingles": "A: \"Cool, catch you soon.\"", "espanol": "Genial, te veo pronto.", "explicacion": "'Catch you' es una forma casual de decir 'nos vemos'." }
+  ],
+  "ejercicios": [
+    { "pregunta": "¿Cómo dices informalmente: \"¿Qué onda?\"?", "respuesta": "What's up?" },
+    { "pregunta": "Traduce: \"Acabo de salir del trabajo\".", "respuesta": "Just got off work." },
+    { "pregunta": "¿Cómo preguntarías: \"¿Tienes ganas de hacer algo?\"?", "respuesta": "Feel like doing something?" },
+    { "pregunta": "¿Qué significa 'starving'?", "respuesta": "Hambriento / Muriendo de hambre." },
+    { "pregunta": "Traduce: \"Me apetece algo de comida\".", "respuesta": "I could go for some food." },
+    { "pregunta": "¿Qué significa el phrasal verb 'hit up' en este contexto?", "respuesta": "Ir a un lugar / Visitar." },
+    { "pregunta": "Traduce: \"I'll head over in a bit\".", "respuesta": "Iré para allá en un rato." },
+    { "pregunta": "¿Cómo dirías \"Te veo pronto\" de forma casual?", "respuesta": "Catch you soon." },
+    { "pregunta": "Traduce: \"Estaré listo\".", "respuesta": "I'll be ready." },
+    { "pregunta": "¿Cómo se dice \"Me parece bien\"?", "respuesta": "Sounds good." }
+  ],
+  "repaso": {
+    "vocabularioAnki": [
+      { "palabra": "Got off work", "traduccion": "Salir del trabajo" },
+      { "palabra": "Feel like", "traduccion": "Tener ganas de" },
+      { "palabra": "Could go for", "traduccion": "Me vendría bien / Me apetece" },
+      { "palabra": "Hit up", "traduccion": "Ir a / Visitar" },
+      { "palabra": "Starving", "traduccion": "Muriendo de hambre" },
+      { "palabra": "Head over", "traduccion": "Ir hacia allá" },
+      { "palabra": "In a bit", "traduccion": "En un rato" },
+      { "palabra": "Catch you soon", "traduccion": "Te veo pronto" },
+      { "palabra": "Ready", "traduccion": "Listo" },
+      { "palabra": "Not much", "traduccion": "No mucho / Nada nuevo" }
+    ],
+    "nuevasConversaciones": [
+      {
+        "titulo": "Práctica: Antojo de Pizza",
+        "lineas": [
+          "A: \"Hey! ________________ (¿Qué onda?)?\"",
+          "B: \"Nothing, just ________________ (salí del trabajo).\"",
+          "A: \"Do you ________________ (tienes ganas de) pizza?\"",
+          "B: \"Man, I ________________ (me vendría bien) a whole pizza! I'm ________________ (muriendo de hambre).\"",
+          "A: \"Let's ________________ (ir a) that place near your house.\"",
+          "B: \"Perfect. ________________ (Estaré listo) in 10 minutes.\"",
+          "A: \"Okay, I'll ________________ (iré para allá) now. ________________ (Te veo pronto).\""
+        ],
+        "respuestas": ["What's up", "got off work", "feel like", "could go for", "starving", "hit up", "I'll be ready", "head over", "Catch you soon"]
+      }
+    ]
+  }
+}

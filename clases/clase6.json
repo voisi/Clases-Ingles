@@ -1,0 +1,54 @@
+{
+  "id": "clase6",
+  "titulo": "Invitado en casa",
+  "dialogo": [
+    { "ingles": "A: \"Come in! Make yourself at home.\"", "espanol": "¡Pasa! Siéntete como en tu casa.", "explicacion": "'Make yourself at home' es la frase estándar de hospitalidad." },
+    { "ingles": "B: \"Thanks! Nice place.\"", "espanol": "¡Gracias! Qué lindo lugar.", "explicacion": "Cumplido común al visitar la casa de alguien." },
+    { "ingles": "A: \"Thanks. Can I get you something to drink?\"", "espanol": "Gracias. ¿Te traigo algo de beber?", "explicacion": "Ofrecimiento de cortesía." },
+    { "ingles": "B: \"Yeah, water's fine.\"", "espanol": "Sí, agua está bien.", "explicacion": "'Water's fine' es una forma de aceptar sin pedir algo complejo." },
+    { "ingles": "A: \"Cool. Just grab a seat. I'll be right back.\"", "espanol": "Genial. Toma asiento. Ahora vuelvo.", "explicacion": "'Grab a seat' es invitar a alguien a sentarse." },
+    { "ingles": "B: \"No rush.\"", "espanol": "Sin prisa.", "explicacion": "Indica que la persona puede tomarse su tiempo." }
+  ],
+  "ejercicios": [
+    { "pregunta": "Traduce: \"¡Pasa!\"", "respuesta": "Come in!" },
+    { "pregunta": "¿Cómo dirías: \"Siéntete como en tu casa\"?", "respuesta": "Make yourself at home." },
+    { "pregunta": "¿Cómo halagarías la casa de alguien?", "respuesta": "Nice place." },
+    { "pregunta": "Traduce: \"¿Te traigo algo de beber?\"", "respuesta": "Can I get you something to drink?" },
+    { "pregunta": "¿Cómo dirías \"Agua está bien\"?", "respuesta": "Water's fine." },
+    { "pregunta": "Traduce: \"Toma asiento\".", "respuesta": "Grab a seat." },
+    { "pregunta": "¿Qué significa 'I'll be right back'?", "respuesta": "Ahora mismo vuelvo." },
+    { "pregunta": "Traduce: \"Sin prisa\".", "respuesta": "No rush." },
+    { "pregunta": "¿Cómo dirías \"Quédate aquí\" casualmente?", "respuesta": "Just hang out there." },
+    { "pregunta": "Traduce: \"¿Quieres algo?\"", "respuesta": "Do you want something?" }
+  ],
+  "repaso": {
+    "vocabularioAnki": [
+      { "palabra": "Come in", "traduccion": "Entra / Pasa" },
+      { "palabra": "Make yourself at home", "traduccion": "Siéntete como en casa" },
+      { "palabra": "Nice place", "traduccion": "Bonito lugar" },
+      { "palabra": "Something to drink", "traduccion": "Algo de beber" },
+      { "palabra": "Water's fine", "traduccion": "Agua está bien" },
+      { "palabra": "Grab a seat", "traduccion": "Toma asiento / Siéntate" },
+      { "palabra": "Right back", "traduccion": "Vuelvo enseguida" },
+      { "palabra": "No rush", "traduccion": "Sin prisa" },
+      { "palabra": "Grab", "traduccion": "Agarrar / Tomar" },
+      { "palabra": "Feel at home", "traduccion": "Sentirse en casa" }
+    ],
+    "nuevasConversaciones": [
+      {
+        "titulo": "Práctica: Visita de amigos",
+        "lineas": [
+          "A: \"Hey! ________________ (¡Pasa!)!\"",
+          "B: \"Wow, ________________ (lindo lugar).\"",
+          "A: \"Thanks. Please, ________________ (siéntete como en casa).\"",
+          "B: \"Thank you. It's very cozy.\"",
+          "A: \"________________ (¿Te traigo algo de beber?)? Soda? Juice?\"",
+          "B: \"No, ________________ (el agua está bien).\"",
+          "A: \"Okay. ________________ (Toma asiento). I'll ________________ (vuelvo enseguida) with the water.\"",
+          "B: \"________________ (Sin prisa), take your time.\""
+        ],
+        "respuestas": ["Come in", "nice place", "make yourself at home", "Can I get you something to drink", "water's fine", "Grab a seat", "be right back", "No rush"]
+      }
+    ]
+  }
+}

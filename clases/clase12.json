@@ -1,0 +1,52 @@
+{
+  "id": "clase12",
+  "titulo": "El fin de semana",
+  "dialogo": [
+    { "ingles": "A: \"How was your weekend?\"", "espanol": "¿Cómo estuvo tu fin de semana?", "explicacion": "Pregunta social clásica para iniciar conversación." },
+    { "ingles": "B: \"It was great! I went hiking with some friends.\"", "espanol": "¡Estuvo genial! Fui a hacer senderismo con unos amigos.", "explicacion": "'Hiking' es caminar por la naturaleza o montaña." },
+    { "ingles": "A: \"That sounds fun. Where did you go?\"", "espanol": "Eso suena divertido. ¿A dónde fueron?", "explicacion": "Muestra interés en la actividad." },
+    { "ingles": "B: \"We went to the national park. The views were amazing.\"", "espanol": "Fuimos al parque nacional. Las vistas eran increíbles.", "explicacion": "'Views' se refiere al paisaje." },
+    { "ingles": "A: \"I've always wanted to go there.\"", "espanol": "Siempre he querido ir allí.", "explicacion": "Uso del presente perfecto para deseos no cumplidos aún." },
+    { "ingles": "B: \"You should! It's worth it.\"", "espanol": "¡Deberías! Vale la pena.", "explicacion": "'It's worth it' indica que el esfuerzo o tiempo compensa el resultado." }
+  ],
+  "ejercicios": [
+    { "pregunta": "¿Cómo preguntas cómo estuvo el fin de semana?", "respuesta": "How was your weekend?" },
+    { "pregunta": "Traduce: \"Hacer senderismo\".", "respuesta": "Hiking." },
+    { "pregunta": "¿Cómo dirías \"Eso suena divertido\"?", "respuesta": "That sounds fun." },
+    { "pregunta": "Traduce: \"Las vistas eran increíbles\".", "respuesta": "The views were amazing." },
+    { "pregunta": "¿Qué significa 'It's worth it'?", "respuesta": "Vale la pena." },
+    { "pregunta": "Traduce: \"Siempre he querido ir\".", "respuesta": "I've always wanted to go." },
+    { "pregunta": "¿Cómo dirías \"Deberías hacerlo\"?", "respuesta": "You should!" },
+    { "pregunta": "Traduce: \"Parque nacional\".", "respuesta": "National park." },
+    { "pregunta": "¿Qué significa 'Amazing'?", "respuesta": "Increíble / Asombroso." },
+    { "pregunta": "Traduce: \"Fui con algunos amigos\".", "respuesta": "I went with some friends." }
+  ],
+  "repaso": {
+    "vocabularioAnki": [
+      { "palabra": "Weekend", "traduccion": "Fin de semana" },
+      { "palabra": "Hiking", "traduccion": "Senderismo / Caminata" },
+      { "palabra": "Sounds fun", "traduccion": "Suena divertido" },
+      { "palabra": "National park", "traduccion": "Parque nacional" },
+      { "palabra": "Views", "traduccion": "Vistas / Paisaje" },
+      { "palabra": "Amazing", "traduccion": "Increíble" },
+      { "palabra": "Always wanted to", "traduccion": "Siempre he querido" },
+      { "palabra": "Worth it", "traduccion": "Vale la pena" },
+      { "palabra": "Went", "traduccion": "Fui / Fuimos" },
+      { "palabra": "Hiking with friends", "traduccion": "Senderismo con amigos" }
+    ],
+    "nuevasConversaciones": [
+      {
+        "titulo": "Práctica: Planes de montaña",
+        "lineas": [
+          "A: \"Hi! ________________ (¿Cómo estuvo tu fin de semana?)?\"",
+          "B: \"Good! I ________________ (fui a hacer senderismo).\"",
+          "A: \"Oh, ________________ (eso suena divertido). ________________ (¿A dónde fuiste?)?\"",
+          "B: \"To the mountains. ________________ (Las vistas eran increíbles).\"",
+          "A: \"Nice, ________________ (siempre he querido ir) there.\"",
+          "B: \"________________ (Deberías)! ________________ (Vale la pena).\""
+        ],
+        "respuestas": ["How was your weekend", "went hiking", "that sounds fun", "Where did you go", "The views were amazing", "I've always wanted to go", "You should", "It's worth it"]
+      }
+    ]
+  }
+}
